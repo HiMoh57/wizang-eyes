@@ -1,7 +1,7 @@
 import os
-from pydantic_settings import BaseSettings
 
-class Settings(BaseSettings):
+
+class Settings:
     EYES_HOST: str = os.getenv("EYES_HOST", "0.0.0.0")
     EYES_PORT: int = int(os.getenv("EYES_PORT", "8000"))
     EYES_DEBUG: bool = os.getenv("EYES_DEBUG", "false").lower() == "true"
@@ -13,4 +13,6 @@ class Settings(BaseSettings):
     EYES_API_KEYS: str = os.getenv("EYES_API_KEYS", "")
     EYES_RATE_LIMIT: int = int(os.getenv("EYES_RATE_LIMIT", "60"))
 
+
 settings = Settings()
+
