@@ -1,0 +1,105 @@
+[
+  {
+    "url": "https://gstcouncil.gov.in",
+    "task": "Click Officers Login",
+    "expected": "OFFICER'S LOGIN",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 968.0,
+      "avg_latency": 1.85,
+      "runs": [
+        {
+          "success": true,
+          "tokens": 968,
+          "latency": 0.85,
+          "pred": {
+            "action": "click",
+            "x": 611,
+            "y": 133,
+            "element": "OFFICER'S LOGIN"
+          }
+        },
+        {
+          "success": true,
+          "tokens": 968,
+          "latency": 1.35,
+          "pred": {
+            "action": "click",
+            "x": 611,
+            "y": 133,
+            "element": "OFFICER'S LOGIN"
+          }
+        },
+        {
+          "success": true,
+          "tokens": 968,
+          "latency": 3.34,
+          "pred": {
+            "action": "click",
+            "x": 611,
+            "y": 133,
+            "element": "OFFICER'S LOGIN"
+          }
+        }
+      ]
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 16173.0,
+      "avg_latency": 16.42,
+      "runs": [
+        {
+          "success": false,
+          "tokens": 16173,
+          "latency": 1.09,
+          "pred": {
+            "action": "click",
+            "target": "Officer\u2019s Login"
+          }
+        },
+        {
+          "success": true,
+          "tokens": 16173,
+          "latency": 15.21,
+          "pred": {
+            "action": "click",
+            "target": "Officer's Login"
+          }
+        },
+        {
+          "success": true,
+          "tokens": 16173,
+          "latency": 32.97,
+          "pred": {
+            "action": "click",
+            "target": "Officer's Login"
+          }
+        }
+      ]
+    },
+    "screenshot": {
+      "success_rate": 0.0,
+      "avg_latency": 0.0,
+      "runs": [
+        {
+          "success": false,
+          "tokens": 16173,
+          "latency": 0,
+          "pred": {}
+        },
+        {
+          "success": false,
+          "tokens": 16173,
+          "latency": 0,
+          "pred": {}
+        },
+        {
+          "success": false,
+          "tokens": 16173,
+          "latency": 0,
+          "pred": {}
+        }
+      ]
+    }
+  }
+]

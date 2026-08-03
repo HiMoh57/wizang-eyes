@@ -1,0 +1,10 @@
+__pycache__
+.git
+.env
+venv
+node_modules
+*.egg-info
+research/
+examples/
+*.md
+!README.md

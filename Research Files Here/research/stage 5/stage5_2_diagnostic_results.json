@@ -1,0 +1,786 @@
+{
+  "gst_2s": [
+    {
+      "frame_id": 0,
+      "url": "https://gstcouncil.gov.in/",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "error: Frame.frame_element: Frame has been detached.",
+      "elements_found": 31,
+      "sample_elements": [
+        {
+          "t": "link",
+          "tx": "RTI",
+          "x": 97,
+          "y": 0,
+          "frame_id": 0,
+          "frame_url": "https://gstcouncil.gov.in/",
+          "local_x": 97,
+          "local_y": 0
+        },
+        {
+          "t": "link",
+          "tx": "Sitemap",
+          "x": 139,
+          "y": 0,
+          "frame_id": 0,
+          "frame_url": "https://gstcouncil.gov.in/",
+          "local_x": 139,
+          "local_y": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 1,
+      "url": "https://gstcouncil.gov.in/map-location/test.html",
+      "offset": [
+        110,
+        1128.359375
+      ],
+      "offset_status": "ok",
+      "elements_found": 1,
+      "sample_elements": [
+        {
+          "t": "link",
+          "tx": "Simplemaps.com Trial",
+          "x": 323,
+          "y": 1555,
+          "frame_id": 1,
+          "frame_url": "https://gstcouncil.gov.in/map-location/test.html",
+          "local_x": 213,
+          "local_y": 427
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "url": "https://platform.twitter.com/widgets/widget_iframe.1227a5674072e080ffb1ba14ac0c1079.html?origin=https%3A%2F%2Fgstcouncil.gov.in",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 3,
+      "url": "https://www.youtube.com/embed/k7X0M6-nwvI?wmode=opaque",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 1,
+      "sample_elements": [
+        {
+          "t": "button",
+          "tx": "Hide player controls",
+          "x": 0,
+          "y": 0,
+          "frame_id": 3,
+          "frame_url": "https://www.youtube.com/embed/k7X0M6-nwvI?wmode=opaque",
+          "local_x": 0,
+          "local_y": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "url": "https://www.youtube.com/embed/OUENDim5HD8?wmode=opaque",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 1,
+      "sample_elements": [
+        {
+          "t": "button",
+          "tx": "Hide player controls",
+          "x": 0,
+          "y": 0,
+          "frame_id": 4,
+          "frame_url": "https://www.youtube.com/embed/OUENDim5HD8?wmode=opaque",
+          "local_x": 0,
+          "local_y": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 5,
+      "url": "https://syndication.twitter.com/srv/timeline-profile/screen-name/GST_Council?dnt=false&embedId=twitter-widget-0&features=eyJ0ZndfdGltZWxpbmVfbGlzdCI6eyJidWNrZXQiOltdLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2ZvbGxvd2VyX2NvdW50X3N1bnNldCI6eyJidWNrZXQiOnRydWUsInZlcnNpb24iOm51bGx9LCJ0ZndfdHdlZXRfZWRpdF9iYWNrZW5kIjp7ImJ1Y2tldCI6Im9uIiwidmVyc2lvbiI6bnVsbH0sInRmd19yZWZzcmNfc2Vzc2lvbiI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfZm9zbnJfc29mdF9pbnRlcnZlbnRpb25zX2VuYWJsZWQiOnsiYnVja2V0Ijoib24iLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X21peGVkX21lZGlhXzE1ODk3Ijp7ImJ1Y2tldCI6InRyZWF0bWVudCIsInZlcnNpb24iOm51bGx9LCJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3Nob3dfYmlyZHdhdGNoX3Bpdm90c19lbmFibGVkIjp7ImJ1Y2tldCI6Im9uIiwidmVyc2lvbiI6bnVsbH0sInRmd19kdXBsaWNhdGVfc2NyaWJlc190b19zZXR0aW5ncyI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfdXNlX3Byb2ZpbGVfaW1hZ2Vfc2hhcGVfZW5hYmxlZCI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfdmlkZW9faGxzX2R5bmFtaWNfbWFuaWZlc3RzXzE1MDgyIjp7ImJ1Y2tldCI6InRydWVfYml0cmF0ZSIsInZlcnNpb24iOm51bGx9LCJ0ZndfbGVnYWN5X3RpbWVsaW5lX3N1bnNldCI6eyJidWNrZXQiOnRydWUsInZlcnNpb24iOm51bGx9LCJ0ZndfdHdlZXRfZWRpdF9mcm9udGVuZCI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9fQ%3D%3D&frame=false&hideBorder=false&hideFooter=false&hideHeader=false&hideScrollBar=false&lang=en&maxHeight=250px&origin=http%3A%2F%2Fgstcouncil.gov.in%2F&sessionId=7f913f5e67550f422e67b0f76f72915a4f03af05&showHeader=true&showReplies=false&transparent=false&widgetsVersion=6a3ad42b224df%3A1778106238597",
+      "offset": [
+        273,
+        2377.15625
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 6,
+      "url": "about:blank",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    }
+  ],
+  "gst_6s": [
+    {
+      "frame_id": 0,
+      "url": "https://gstcouncil.gov.in/",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "error: Frame.frame_element: Frame has been detached.",
+      "elements_found": 31,
+      "sample_elements": [
+        {
+          "t": "link",
+          "tx": "RTI",
+          "x": 97,
+          "y": 0,
+          "frame_id": 0,
+          "frame_url": "https://gstcouncil.gov.in/",
+          "local_x": 97,
+          "local_y": 0
+        },
+        {
+          "t": "link",
+          "tx": "Sitemap",
+          "x": 139,
+          "y": 0,
+          "frame_id": 0,
+          "frame_url": "https://gstcouncil.gov.in/",
+          "local_x": 139,
+          "local_y": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 1,
+      "url": "https://gstcouncil.gov.in/map-location/test.html",
+      "offset": [
+        110,
+        1115.359375
+      ],
+      "offset_status": "ok",
+      "elements_found": 1,
+      "sample_elements": [
+        {
+          "t": "link",
+          "tx": "Simplemaps.com Trial",
+          "x": 323,
+          "y": 1542,
+          "frame_id": 1,
+          "frame_url": "https://gstcouncil.gov.in/map-location/test.html",
+          "local_x": 213,
+          "local_y": 427
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "url": "https://www.youtube.com/embed/k7X0M6-nwvI?wmode=opaque",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 1,
+      "sample_elements": [
+        {
+          "t": "button",
+          "tx": "Hide player controls",
+          "x": 0,
+          "y": 0,
+          "frame_id": 2,
+          "frame_url": "https://www.youtube.com/embed/k7X0M6-nwvI?wmode=opaque",
+          "local_x": 0,
+          "local_y": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 3,
+      "url": "https://www.youtube.com/embed/OUENDim5HD8?wmode=opaque",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 1,
+      "sample_elements": [
+        {
+          "t": "button",
+          "tx": "Hide player controls",
+          "x": 0,
+          "y": 0,
+          "frame_id": 3,
+          "frame_url": "https://www.youtube.com/embed/OUENDim5HD8?wmode=opaque",
+          "local_x": 0,
+          "local_y": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "url": "https://platform.twitter.com/widgets/widget_iframe.1227a5674072e080ffb1ba14ac0c1079.html?origin=https%3A%2F%2Fgstcouncil.gov.in",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 5,
+      "url": "https://syndication.twitter.com/srv/timeline-profile/screen-name/GST_Council?dnt=false&embedId=twitter-widget-0&features=eyJ0ZndfdGltZWxpbmVfbGlzdCI6eyJidWNrZXQiOltdLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2ZvbGxvd2VyX2NvdW50X3N1bnNldCI6eyJidWNrZXQiOnRydWUsInZlcnNpb24iOm51bGx9LCJ0ZndfdHdlZXRfZWRpdF9iYWNrZW5kIjp7ImJ1Y2tldCI6Im9uIiwidmVyc2lvbiI6bnVsbH0sInRmd19yZWZzcmNfc2Vzc2lvbiI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfZm9zbnJfc29mdF9pbnRlcnZlbnRpb25zX2VuYWJsZWQiOnsiYnVja2V0Ijoib24iLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X21peGVkX21lZGlhXzE1ODk3Ijp7ImJ1Y2tldCI6InRyZWF0bWVudCIsInZlcnNpb24iOm51bGx9LCJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3Nob3dfYmlyZHdhdGNoX3Bpdm90c19lbmFibGVkIjp7ImJ1Y2tldCI6Im9uIiwidmVyc2lvbiI6bnVsbH0sInRmd19kdXBsaWNhdGVfc2NyaWJlc190b19zZXR0aW5ncyI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfdXNlX3Byb2ZpbGVfaW1hZ2Vfc2hhcGVfZW5hYmxlZCI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfdmlkZW9faGxzX2R5bmFtaWNfbWFuaWZlc3RzXzE1MDgyIjp7ImJ1Y2tldCI6InRydWVfYml0cmF0ZSIsInZlcnNpb24iOm51bGx9LCJ0ZndfbGVnYWN5X3RpbWVsaW5lX3N1bnNldCI6eyJidWNrZXQiOnRydWUsInZlcnNpb24iOm51bGx9LCJ0ZndfdHdlZXRfZWRpdF9mcm9udGVuZCI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9fQ%3D%3D&frame=false&hideBorder=false&hideFooter=false&hideHeader=false&hideScrollBar=false&lang=en&maxHeight=250px&origin=http%3A%2F%2Fgstcouncil.gov.in%2F&sessionId=97e17b3eccb3dfefab6db703005dee64cedac3dd&showHeader=true&showReplies=false&transparent=false&widgetsVersion=6a3ad42b224df%3A1778106238597",
+      "offset": [
+        273,
+        2364.15625
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 6,
+      "url": "about:blank",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    }
+  ],
+  "clean_youtube": [
+    {
+      "frame_id": 0,
+      "url": "https://www.w3schools.com/html/html_youtube.asp",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "error: Frame.frame_element: Frame has been detached.",
+      "elements_found": 62,
+      "sample_elements": [
+        {
+          "t": "link",
+          "tx": "Home link",
+          "x": 0,
+          "y": 0,
+          "frame_id": 0,
+          "frame_url": "https://www.w3schools.com/html/html_youtube.asp",
+          "local_x": 0,
+          "local_y": 0
+        },
+        {
+          "t": "link",
+          "tx": "Tutorials",
+          "x": 75,
+          "y": 0,
+          "frame_id": 0,
+          "frame_url": "https://www.w3schools.com/html/html_youtube.asp",
+          "local_x": 75,
+          "local_y": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 1,
+      "url": "about:blank",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 2,
+      "url": "https://ssum-sec.casalemedia.com/usermatch?cb=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fgpp%3D%26gpp_sid%3D%26pslabel%3Dnull%26bidder%3Dix%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D&gdpr=0&gdpr_consent=&gpp=&gpp_sid=&s=195671&us_privacy=1---&C=1",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 3,
+      "url": "https://ssp-sync.criteo.com/user-sync/iframe?gdprapplies=0&gdpr=&ccpa=1---&gpp=&gpp_sid=&redir=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Dcriteo%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24%7BCRITEO_USER_ID%7D&profile=230",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 4,
+      "url": "https://sync.richaudience.com/74889303289e27f327ad0c6de7be7264/?consentString=&r=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Drichaudience%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%5BPDID%5D&rd=1",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 5,
+      "url": "https://eb2.3lift.com/sync?ld=1&gdpr=0&cmp_cs=&us_privacy=1---&gpp=&gpp_sid=&redir=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Dtriplelift%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24UID",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 6,
+      "url": "",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 7,
+      "url": "about:blank",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 8,
+      "url": "about:blank",
+      "offset": [
+        1112.984375,
+        517
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 9,
+      "url": "about:blank",
+      "offset": [
+        1132.46875,
+        640.421875
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 10,
+      "url": "about:blank",
+      "offset": [
+        302.984375,
+        106
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 11,
+      "url": "https://ad.360yield.com/user_sync?rt=html&gdpr=0&gdpr_consent=&us_privacy=1---&gpp=&gpp_sid=&r=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Dimprovedigital%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%7BPUB_USER_ID%7D",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 12,
+      "url": "https://user-sync.fwmrm.net/ad/u?mode=pbs-user-sync&gdpr=0&gdpr_consent=&us_privacy=1---&pbs_redirect=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Dfwssp%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%23%7Buser.id%7D",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 13,
+      "url": "https://onetag-sys.com/usync/?redir=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Donetag%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24%7BUSER_TOKEN%7D&gdpr=0&gdpr_consent=&us_privacy=1---",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 14,
+      "url": "",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 15,
+      "url": "https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 16,
+      "url": "https://sync.sparteo.com/setuid?gdpr=0&gdpr_consent=&us_privacy=1---&bidder=fwssp&uid=umg384e_7653823584414482442&r=0&alias=sparteo&pslabel=null",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 17,
+      "url": "https://ce.lijit.com/beacon/prebid-server/?gdpr=0&gdpr_consent=&us_privacy=1---&gpp=&gpp_sid=&url=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Dsovrn%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24UID&dnr=1",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 18,
+      "url": "https://rtb.gumgum.com/usync/prbds2s?gdpr=0&gdpr_consent=&us_privacy=1---&r=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Dgumgum%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 19,
+      "url": "",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 20,
+      "url": "https://ads.us.e-planning.net/uspd/1/?ct=1&du=https%3A%2F%2Fpbsj.bricks-co.com%2Fsetuid%3Fpslabel%3Dnull%26bidder%3Deplanning%26gdpr%3D0%26gdpr_consent%3D%26us_privacy%3D1---%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24UID",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 21,
+      "url": "https://usersync.gumgum.com/usersync?b=adf&i=7868686244464833625&gdpr=0&gdpr_consent=",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 22,
+      "url": "https://cm.g.doubleclick.net/pixel?google_nid=gumgum_dbm&google_hm=YV84NzQzMmE2Mi00YWYyLTQyZDAtOTBhOC0xZmY2MzQ3YTE3MjM=&gdpr=0&gdpr_consent=&google_redir=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dgdv",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 23,
+      "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?predirect=https%3A%2F%2Fusersync.gumgum.com%2Fusersync%3Fb%3Dpbm%26i%3D&gdpr=0&gdprConsent=",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 24,
+      "url": "https://usersync.gumgum.com/usersync?b=ttd&i=9a4d4905-dccf-4eca-8923-96df4f5446e8",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 25,
+      "url": "https://usersync.gumgum.com/usersync?b=sus&i=%%esc%%%%uid%%%%escend%%ajPYAcCo8GsAALYAwsEAAAAA",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 26,
+      "url": "https://usersync.gumgum.com/usersync?b=rth&i=pk2FhL7TWQvdalD5k97hN_D1t3ty_4CgN9R-pg2w1hA&pi=gumgum&tc=1",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 27,
+      "url": "https://eus.rubiconproject.com/usync.html?p=gumgum",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 28,
+      "url": "https://c1.adform.net/serving/cookie/match?party=14&cid=1A474E2D-0A72-4CD2-B237-4B298872286A&gdpr=0&gdpr_consent=",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 29,
+      "url": "https://um.simpli.fi/pubmatic?https://simage2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZqcz0xJmNvZGU9ODA2JnRsPTUxODQwMA==&piggybackCookie=uid:$UID&gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid=",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 30,
+      "url": "https://simage2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTM2MiZ0bD0xMjk2MDA==&piggybackCookie=uid:37186a33-d802-4500-847e-a46ddd226b2c&gdpr=0&gdpr_consent=",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 31,
+      "url": "https://simage2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTQwNjQmdGw9NDMyMDA=&piggybackCookie=y-PAErMolE2oAUqsDDleZqrOXKcOCCOwWJeapwzW0-~A&gdpr=0",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 32,
+      "url": "https://image2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZqcz0xJmNvZGU9ODImdGw9MTU3NjgwMCZkcF9pZD0yMg==&piggybackCookie=3222883975327509731&gdpr=0&gdpr_consent=&us_privacy=",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 33,
+      "url": "https://simage2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTQwNjQmdGw9NDMyMDA=&piggybackCookie=y-PAErMolE2oAUqsDDleZqrOXKcOCCOwWJeapwzW0-~A&gdpr=0",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 34,
+      "url": "https://image4.pubmatic.com/AdServer/SPug?partnerID=156078&xid=y-0LIoJ7NE2uW5D82k9Y3UV2WyyRPNU9g-~A&gdpr=0&us_privacy=",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 35,
+      "url": "https://usersync.gumgum.com/usersync?b=pbm&i=1A474E2D-0A72-4CD2-B237-4B298872286A",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "box_none",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 36,
+      "url": "https://eus.rubiconproject.com/usync.html?&p=12186&endpoint=us-west",
+      "offset": [
+        0,
+        0
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 37,
+      "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?p=163389&s=&predirect=https%3A%2F%2Fu-sjc03.e-planning.net%2Fum%3Fdc%3Da208d9366469aa64%26fi%3Dfbb8b83bf39b8011%26uid%3D",
+      "offset": [
+        0,
+        154
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 38,
+      "url": "https://onetag-sys.com/usync/?pubId=5927d926323dc2c",
+      "offset": [
+        0,
+        308
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 39,
+      "url": "https://spl.zeotap.com/?zdid=1361&env=mWeb&gdpr=1&gdpr_consent=&eventType=map",
+      "offset": [
+        0,
+        478
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 40,
+      "url": "https://u-las.4dex.io/ortb/usync.html?publisher_id=1417&r=https%3A%2F%2Fu-sjc03.e-planning.net%2Fum%3Fuid%3D%7BUID%7D%26dc%3D7d0379c2259b3e0e%26fi%3Dfbb8b83bf39b8011",
+      "offset": [
+        0,
+        648
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 41,
+      "url": "https://sync.adkernel.com/user-sync?zone=269038&r=https%3A%2F%2Fu-sjc03.e-planning.net%2Fum%3Fuid%3D%7BUID%7D%26dc%3D06ca82c8327a7f3f%26fi%3Dfbb8b83bf39b8011",
+      "offset": [
+        0,
+        802
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 42,
+      "url": "https://u-sjc03.e-planning.net/um?uid=4247841305826744000V10&dc=e9574f888c9d771d&fi=fbb8b83bf39b8011",
+      "offset": [
+        0,
+        972
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 43,
+      "url": "https://sync.sparteo.com/setuid?gdpr=0&gdpr_consent=&us_privacy=1---&bidder=eplanning&uid=AGovtk5G0y2rpM-l&r=0&alias=sparteo&pslabel=null",
+      "offset": [
+        0,
+        1126
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    },
+    {
+      "frame_id": 44,
+      "url": "https://ads.pubmatic.com/AdServer/js/user_sync.html?p=137711&s=137812&predirect=https%3A%2F%2Fce.lijit.com%2Fmerge%3Fpid%3D58%263pid%3D&gdpr=0&gdpr_consent=",
+      "offset": [
+        0,
+        64
+      ],
+      "offset_status": "ok",
+      "elements_found": 0,
+      "sample_elements": []
+    }
+  ]
+}

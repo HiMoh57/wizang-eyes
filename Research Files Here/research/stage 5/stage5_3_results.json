@@ -1,0 +1,63 @@
+{
+  "A_delayed": {
+    "0s": {
+      "total_elements": 440,
+      "tokens": 14339,
+      "consent_elements_found": 1,
+      "consent_samples": [
+        "Cookie policy"
+      ]
+    },
+    "2s": {
+      "total_elements": 440,
+      "tokens": 14339,
+      "consent_elements_found": 1,
+      "consent_samples": [
+        "Cookie policy"
+      ]
+    },
+    "4s": {
+      "total_elements": 440,
+      "tokens": 14339,
+      "consent_elements_found": 1,
+      "consent_samples": [
+        "Cookie policy"
+      ]
+    },
+    "6s": {
+      "total_elements": 440,
+      "tokens": 14339,
+      "consent_elements_found": 1,
+      "consent_samples": [
+        "Cookie policy"
+      ]
+    }
+  },
+  "B_click_triggered": {
+    "before": {
+      "elements": 131,
+      "tokens": 3556,
+      "dropdown_items": 0
+    },
+    "after": {
+      "elements": 146,
+      "tokens": 3939,
+      "dropdown_items": 2
+    },
+    "net_new_elements": 15
+  },
+  "C_scroll_triggered": {
+    "before_scroll": {
+      "elements": 196,
+      "tokens": 5282
+    },
+    "after_scroll_1": {
+      "elements": 196,
+      "tokens": 5263
+    },
+    "after_scroll_2": {
+      "elements": 196,
+      "tokens": 5263
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# requirements.txt
+playwright>=1.40.0
+
+# Optional: for accurate token counting in benchmarks
+# tiktoken>=0.5.0

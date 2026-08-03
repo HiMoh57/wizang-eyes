@@ -1,0 +1,857 @@
+[
+  {
+    "url": "https://github.com",
+    "task": "Click Sign in",
+    "expected": "Sign in",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 443.0,
+      "avg_latency": 0.22
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3771.0,
+      "avg_latency": 0.46
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.36
+    }
+  },
+  {
+    "url": "https://github.com",
+    "task": "Click Pricing",
+    "expected": "Pricing",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 443.0,
+      "avg_latency": 1.6
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3771.0,
+      "avg_latency": 5.35
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 5.54
+    }
+  },
+  {
+    "url": "https://github.com",
+    "task": "Click Sign up",
+    "expected": "Sign up",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 443.0,
+      "avg_latency": 2.24
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3771.0,
+      "avg_latency": 8.06
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.79
+    }
+  },
+  {
+    "url": "https://github.com",
+    "task": "Click Solutions",
+    "expected": "Solutions",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 443.0,
+      "avg_latency": 2.22
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3771.0,
+      "avg_latency": 8.17
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 5.6
+    }
+  },
+  {
+    "url": "https://wikipedia.org",
+    "task": "Click the English link",
+    "expected": "English",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 827.0,
+      "avg_latency": 2.18
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 2066.0,
+      "avg_latency": 3.7
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.97
+    }
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Main_Page",
+    "task": "Click the search input",
+    "expected": "Search Wikipedia",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 1480.0,
+      "avg_latency": 3.68
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 9843.0,
+      "avg_latency": 19.72
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.57
+    }
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Main_Page",
+    "task": "Click Contents",
+    "expected": "Contents",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 1480.0,
+      "avg_latency": 5.3
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 9843.0,
+      "avg_latency": 19.65
+    },
+    "screenshot": {
+      "success_rate": 0.0,
+      "avg_latency": 4.42
+    }
+  },
+  {
+    "url": "https://wizang.vercel.app",
+    "task": "Click Platform",
+    "expected": "Platform",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 263.0,
+      "avg_latency": 0.87
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 1653.0,
+      "avg_latency": 2.97
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.75
+    }
+  },
+  {
+    "url": "https://wizang.vercel.app",
+    "task": "Click Pricing",
+    "expected": "Pricing",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 263.0,
+      "avg_latency": 1.23
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 1653.0,
+      "avg_latency": 4.35
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.36
+    }
+  },
+  {
+    "url": "https://wizang.vercel.app",
+    "task": "Click Sign In",
+    "expected": "Sign In",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 263.0,
+      "avg_latency": 1.19
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 1653.0,
+      "avg_latency": 4.19
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 1.46
+    }
+  },
+  {
+    "url": "https://wizang.vercel.app",
+    "task": "Click Documentation",
+    "expected": "Documentation",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 263.0,
+      "avg_latency": 1.21
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 1653.0,
+      "avg_latency": 4.26
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.49
+    }
+  },
+  {
+    "url": "https://wizang.vercel.app",
+    "task": "Click Start Verifying",
+    "expected": "Start Verifying",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 263.0,
+      "avg_latency": 1.2
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 1653.0,
+      "avg_latency": 4.27
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.83
+    }
+  },
+  {
+    "url": "https://gstcouncil.gov.in",
+    "task": "Click Officers Login",
+    "expected": "OFFICER'S LOGIN",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 1029.0,
+      "avg_latency": 2.27
+    },
+    "aria": {
+      "success_rate": 0.3333333333333333,
+      "avg_tokens": 16189.0,
+      "avg_latency": 31.52
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.96
+    }
+  },
+  {
+    "url": "https://playwright.dev",
+    "task": "Click Get Started",
+    "expected": "Get started",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 569.0,
+      "avg_latency": 0.31
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 2404.0,
+      "avg_latency": 0.35
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.44
+    }
+  },
+  {
+    "url": "https://playwright.dev",
+    "task": "Click Docs",
+    "expected": "Docs",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 569.0,
+      "avg_latency": 1.0
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 2404.0,
+      "avg_latency": 3.6
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 3.7
+    }
+  },
+  {
+    "url": "https://playwright.dev",
+    "task": "Click MCP",
+    "expected": "MCP",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 569.0,
+      "avg_latency": 2.21
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 2404.0,
+      "avg_latency": 5.54
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 5.09
+    }
+  },
+  {
+    "url": "https://huggingface.co",
+    "task": "Click Sign Up",
+    "expected": "Sign Up",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 810.0,
+      "avg_latency": 0.49
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 4946.0,
+      "avg_latency": 0.27
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 0.31
+    }
+  },
+  {
+    "url": "https://huggingface.co",
+    "task": "Click Pricing",
+    "expected": "Pricing",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 810.0,
+      "avg_latency": 0.35
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 4946.0,
+      "avg_latency": 0.36
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.46
+    }
+  },
+  {
+    "url": "https://docs.python.org/3/",
+    "task": "Click Tutorial",
+    "expected": "Tutorial",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 1544.0,
+      "avg_latency": 0.59
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3068.0,
+      "avg_latency": 2.25
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 3.12
+    }
+  },
+  {
+    "url": "https://docs.python.org/3/",
+    "task": "Click What's New",
+    "expected": "What's New",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 1544.0,
+      "avg_latency": 3.62
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3068.0,
+      "avg_latency": 4.22
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 1.46
+    }
+  },
+  {
+    "url": "https://docs.python.org/3/",
+    "task": "Click Library Reference",
+    "expected": "Library Reference",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 1544.0,
+      "avg_latency": 1.83
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3068.0,
+      "avg_latency": 6.11
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 3.34
+    }
+  },
+    {
+    "url": "https://nextjs.org",
+    "task": "Click Get Started",
+    "expected": "Get Started",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 398.0,
+      "avg_latency": 0.17
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3366.0,
+      "avg_latency": 0.25
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.37
+    }
+  },
+  {
+    "url": "https://nextjs.org",
+    "task": "Click Learn",
+    "expected": "Learn",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 398.0,
+      "avg_latency": 0.37
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3366.0,
+      "avg_latency": 0.38
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.9
+    }
+  },
+    {
+    "url": "https://tailwindcss.com",
+    "task": "Click Get Started",
+    "expected": "Get Started",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 312.0,
+      "avg_latency": 0.23
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 4713.0,
+      "avg_latency": 0.25
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 0.1
+    }
+  },
+  {
+    "url": "https://tailwindcss.com",
+    "task": "Click Docs",
+    "expected": "Docs",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 312.0,
+      "avg_latency": 0.22
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 4713.0,
+      "avg_latency": 1.34
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 1.68
+    }
+  },
+    {
+    "url": "https://www.gst.gov.in",
+    "task": "Click the GST Law link",
+    "expected": "GST Law",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 608.0,
+      "avg_latency": 0.27
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3244.0,
+      "avg_latency": 0.41
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 0.24
+    }
+  },
+    {
+    "url": "https://www.gst.gov.in",
+    "task": "Click Help and tax payer facilities",
+    "expected": "Help and TaxPayer Facilities",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 608.0,
+      "avg_latency": 0.24
+    },
+    "aria": {
+      "success_rate": 0.3333333333333333,
+      "avg_tokens": 3244.0,
+      "avg_latency": 0.11
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 0.21
+    }
+  },
+  {
+    "url": "https://vercel.com",
+    "task": "Click Deploy Now",
+    "expected": "Deploy Now",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 305.0,
+      "avg_latency": 0.19
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 2982.0,
+      "avg_latency": 0.33
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 0.2
+    }
+  },
+  {
+    "url": "https://vercel.com",
+    "task": "Click Pricing",
+    "expected": "Pricing",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 305.0,
+      "avg_latency": 1.2
+    },
+    "aria": {
+      "success_rate": 0.3333333333333333,
+      "avg_tokens": 2982.0,
+      "avg_latency": 2.09
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 3.34
+    }
+  },
+  {
+    "url": "https://vercel.com",
+    "task": "Click Enterprise",
+    "expected": "Enterprise",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 305.0,
+      "avg_latency": 1.44
+    },
+    "aria": {
+      "success_rate": 0.3333333333333333,
+      "avg_tokens": 2982.0,
+      "avg_latency": 2.11
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 3.06
+    }
+  },
+  {
+    "url": "https://mozilla.org",
+    "task": "Click Products",
+    "expected": "Products",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 1206.0,
+      "avg_latency": 0.18
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3246.0,
+      "avg_latency": 0.41
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.43
+    }
+  },
+  {
+    "url": "https://mozilla.org",
+    "task": "Click About Us",
+    "expected": "About us",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 1206.0,
+      "avg_latency": 1.5
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3246.0,
+      "avg_latency": 3.2
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 1.78
+    }
+  },
+  {
+    "url": "https://groq.com",
+    "task": "Click start building",
+    "expected": "Start Building",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 493.0,
+      "avg_latency": 0.24
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3192.0,
+      "avg_latency": 0.42
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.44
+    }
+  },
+  {
+    "url": "https://groq.com",
+    "task": "Click Pricing",
+    "expected": "Pricing",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 493.0,
+      "avg_latency": 2.51
+    },
+    "aria": {
+      "success_rate": 0.3333333333333333,
+      "avg_tokens": 3192.0,
+      "avg_latency": 2.1
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 4.7
+    }
+  },
+  {
+    "url": "https://groq.com",
+    "task": "Click Enterprises",
+    "expected": "Enterprises",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 493.0,
+      "avg_latency": 1.45
+    },
+    "aria": {
+      "success_rate": 0.3333333333333333,
+      "avg_tokens": 3192.0,
+      "avg_latency": 2.08
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 3.71
+    }
+  },
+    {
+    "url": "https://news.ycombinator.com",
+    "task": "Click new",
+    "expected": "new",
+    "semantic": {
+      "success_rate": 0.3333333333333333,
+      "avg_tokens": 3766.0,
+      "avg_latency": 0.13
+    },
+    "aria": {
+      "success_rate": 0.0,
+      "avg_tokens": 9972.0,
+      "avg_latency": 0.0
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 0.24
+    }
+  },
+    {
+    "url": "https://news.ycombinator.com",
+    "task": "Click ask",
+    "expected": "ask",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3808.0,
+      "avg_latency": 0.36
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 9943.0,
+      "avg_latency": 10.41
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 1.59
+    }
+  },
+  {
+    "url": "https://news.ycombinator.com",
+    "task": "Click past",
+    "expected": "past",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 3808.0,
+      "avg_latency": 11.5
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 9943.0,
+      "avg_latency": 19.76
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 3.32
+    }
+  },
+  {
+    "url": "https://news.ycombinator.com",
+    "task": "Click show",
+    "expected": "show",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3808.0,
+      "avg_latency": 7.71
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 9943.0,
+      "avg_latency": 13.31
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 4.45
+    }
+  },
+  {
+    "url": "https://news.ycombinator.com",
+    "task": "Click jobs",
+    "expected": "jobs",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3808.0,
+      "avg_latency": 7.6
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 9943.0,
+      "avg_latency": 19.59
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 3.27
+    }
+  },
+  {
+    "url": "https://anthropic.com",
+    "task": "Click Research",
+    "expected": "Research",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 397.0,
+      "avg_latency": 0.14
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3815.0,
+      "avg_latency": 0.18
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 0.31
+    }
+  },
+    {
+    "url": "https://anthropic.com",
+    "task": "Click News",
+    "expected": "News",
+    "semantic": {
+      "success_rate": 0.0,
+      "avg_tokens": 397.0,
+      "avg_latency": 0.73
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 3815.0,
+      "avg_latency": 5.41
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 5.26
+    }
+  },
+  {
+    "url": "https://anthropic.com",
+    "task": "Click Claude",
+    "expected": "Claude",
+    "semantic": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 397.0,
+      "avg_latency": 1.49
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 3815.0,
+      "avg_latency": 4.92
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 5.13
+    }
+  },
+    {
+    "url": "https://duckduckgo.com",
+    "task": "Click the search box",
+    "expected": "Search",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 236.0,
+      "avg_latency": 0.2
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 5614.0,
+      "avg_latency": 2.68
+    },
+    "screenshot": {
+      "success_rate": 0.6666666666666666,
+      "avg_latency": 1.87
+    }
+  },
+    {
+    "url": "https://duckduckgo.com",
+    "task": "Click Ask AI",
+    "expected": "Ask AI",
+    "semantic": {
+      "success_rate": 1.0,
+      "avg_tokens": 236.0,
+      "avg_latency": 0.25
+    },
+    "aria": {
+      "success_rate": 1.0,
+      "avg_tokens": 5614.0,
+      "avg_latency": 0.37
+    },
+    "screenshot": {
+      "success_rate": 0.3333333333333333,
+      "avg_latency": 2.06
+    }
+  }
+]

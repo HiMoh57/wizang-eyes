@@ -1,0 +1,499 @@
+[
+  {
+    "url": "https://google.com",
+    "semantic_tokens": 903,
+    "aria_tokens": 1488,
+    "elements": [
+      {
+        "t": "a",
+        "tx": "About",
+        "x": 21,
+        "y": 17
+      },
+      {
+        "t": "a",
+        "tx": "Store",
+        "x": 78,
+        "y": 17
+      },
+      {
+        "t": "a",
+        "tx": "Gmail",
+        "x": 1030,
+        "y": 17
+      },
+      {
+        "t": "a",
+        "tx": "Images",
+        "x": 1079,
+        "y": 17
+      },
+      {
+        "t": "a",
+        "tx": "Google apps",
+        "x": 1137,
+        "y": 9
+      },
+      {
+        "t": "a",
+        "tx": "Sign in",
+        "x": 1185,
+        "y": 9
+      },
+      {
+        "t": "d",
+        "tx": "Share",
+        "x": 840,
+        "y": 172
+      },
+      {
+        "t": "t",
+        "tx": "Search",
+        "x": 396,
+        "y": 247
+      },
+      {
+        "t": "d",
+        "tx": "Search by voice",
+        "x": 843,
+        "y": 260
+      },
+      {
+        "t": "d",
+        "tx": "Search by image",
+        "x": 883,
+        "y": 260
+      },
+      {
+        "t": "i",
+        "tx": "Google Search",
+        "x": 499,
+        "y": 327
+      },
+      {
+        "t": "i",
+        "tx": "I'm Feeling Lucky",
+        "x": 638,
+        "y": 327
+      },
+      {
+        "t": "a",
+        "tx": "\u0939\u093f\u0928\u094d\u0926\u0940",
+        "x": 533,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u09ac\u09be\u0982\u09b2\u09be",
+        "x": 560,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41",
+        "x": 586,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u092e\u0930\u093e\u0920\u0940",
+        "x": 628,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd",
+        "x": 658,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0",
+        "x": 690,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u0c95\u0ca8\u0ccd\u0ca8\u0ca1",
+        "x": 738,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02",
+        "x": 765,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "\u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40",
+        "x": 821,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "Advertising",
+        "x": 20,
+        "y": 674
+      },
+      {
+        "t": "a",
+        "tx": "Business",
+        "x": 119,
+        "y": 674
+      },
+      {
+        "t": "a",
+        "tx": "How Search works",
+        "x": 206,
+        "y": 674
+      },
+      {
+        "t": "a",
+        "tx": "Privacy",
+        "x": 1035,
+        "y": 674
+      },
+      {
+        "t": "a",
+        "tx": "Terms",
+        "x": 1111,
+        "y": 674
+      },
+      {
+        "t": "d",
+        "tx": "Settings",
+        "x": 1179,
+        "y": 674
+      },
+      {
+        "t": "s",
+        "tx": "Close",
+        "x": 718,
+        "y": 192
+      },
+      {
+        "t": "i",
+        "tx": "Share link",
+        "x": 533,
+        "y": 484
+      }
+    ]
+  },
+  {
+    "url": "https://github.com",
+    "semantic_tokens": 443,
+    "aria_tokens": 3852,
+    "elements": [
+      {
+        "t": "a",
+        "tx": "Skip to content",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "t": "h",
+        "tx": "Navigation Menu",
+        "x": 0,
+        "y": 16
+      },
+      {
+        "t": "a",
+        "tx": "Homepage",
+        "x": 32,
+        "y": 18
+      },
+      {
+        "t": "b",
+        "tx": "Platform",
+        "x": 80,
+        "y": 16
+      },
+      {
+        "t": "b",
+        "tx": "Solutions",
+        "x": 181,
+        "y": 16
+      },
+      {
+        "t": "b",
+        "tx": "Resources",
+        "x": 286,
+        "y": 16
+      },
+      {
+        "t": "b",
+        "tx": "Open Source",
+        "x": 400,
+        "y": 16
+      },
+      {
+        "t": "b",
+        "tx": "Enterprise",
+        "x": 531,
+        "y": 16
+      },
+      {
+        "t": "a",
+        "tx": "Pricing",
+        "x": 641,
+        "y": 16
+      },
+      {
+        "t": "b",
+        "tx": "Search or jump to\u2026",
+        "x": 1053,
+        "y": 21
+      },
+      {
+        "t": "a",
+        "tx": "Sign in",
+        "x": 1096,
+        "y": 20
+      },
+      {
+        "t": "a",
+        "tx": "Sign up",
+        "x": 1175,
+        "y": 20
+      },
+      {
+        "t": "h",
+        "tx": "The future of building happens together",
+        "x": 178,
+        "y": 164
+      },
+      {
+        "t": "i",
+        "tx": "you@domain.com",
+        "x": 312,
+        "y": 416
+      },
+      {
+        "t": "b",
+        "tx": "Sign up for GitHub",
+        "x": 577,
+        "y": 412
+      },
+      {
+        "t": "a",
+        "tx": "Try GitHub Copilot",
+        "x": 785,
+        "y": 408
+      },
+      {
+        "t": "a",
+        "tx": "Back to top",
+        "x": 1220,
+        "y": 660
+      }
+    ]
+  },
+  {
+    "url": "https://wizang.vercel.app",
+    "semantic_tokens": 263,
+    "aria_tokens": 1653,
+    "elements": [
+      {
+        "t": "a",
+        "tx": "W\nWizang",
+        "x": 24,
+        "y": 16
+      },
+      {
+        "t": "a",
+        "tx": "Platform",
+        "x": 416,
+        "y": 22
+      },
+      {
+        "t": "a",
+        "tx": "Solutions",
+        "x": 504,
+        "y": 22
+      },
+      {
+        "t": "a",
+        "tx": "Pricing",
+        "x": 598,
+        "y": 22
+      },
+      {
+        "t": "a",
+        "tx": "Documentation",
+        "x": 677,
+        "y": 22
+      },
+      {
+        "t": "a",
+        "tx": "Sign In",
+        "x": 1066,
+        "y": 22
+      },
+      {
+        "t": "a",
+        "tx": "Start Verifying",
+        "x": 1128,
+        "y": 14
+      },
+      {
+        "t": "h",
+        "tx": "The knowledge layer\nfor modern AI.",
+        "x": 152,
+        "y": 139
+      },
+      {
+        "t": "a",
+        "tx": "Start building for free",
+        "x": 386,
+        "y": 447
+      },
+      {
+        "t": "a",
+        "tx": "Read the documentation",
+        "x": 653,
+        "y": 447
+      }
+    ]
+  },
+  {
+    "url": "https://amazon.com",
+    "semantic_tokens": 77,
+    "aria_tokens": 117,
+    "elements": [
+      {
+        "t": "b",
+        "tx": "Continue shopping",
+        "x": 493,
+        "y": 202
+      },
+      {
+        "t": "a",
+        "tx": "Conditions of Use",
+        "x": 546,
+        "y": 351
+      },
+      {
+        "t": "a",
+        "tx": "Privacy Policy",
+        "x": 665,
+        "y": 351
+      }
+    ]
+  },
+  {
+    "url": "https://gst.gov.in",
+    "semantic_tokens": 483,
+    "aria_tokens": 3214,
+    "elements": [
+      {
+        "t": "a",
+        "tx": "Skip to Main Content",
+        "x": 1017,
+        "y": 9
+      },
+      {
+        "t": "h",
+        "tx": "Goods and Services Tax\nGovernment of India, States",
+        "x": 161,
+        "y": 45
+      },
+      {
+        "t": "a",
+        "tx": "REGISTER",
+        "x": 1016,
+        "y": 68
+      },
+      {
+        "t": "a",
+        "tx": "LOGIN",
+        "x": 1133,
+        "y": 68
+      },
+      {
+        "t": "a",
+        "tx": "Home",
+        "x": 41,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "Services",
+        "x": 156,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "GST Law",
+        "x": 256,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "Downloads",
+        "x": 350,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "Search Taxpayer",
+        "x": 466,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "Help and Taxpayer Facilities",
+        "x": 612,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "e-Invoice",
+        "x": 811,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "News and Updates",
+        "x": 903,
+        "y": 142
+      },
+      {
+        "t": "a",
+        "tx": "VIEW ALL",
+        "x": 661,
+        "y": 567
+      },
+      {
+        "t": "a",
+        "tx": "Extension of timeline for implementation of mandat",
+        "x": 86,
+        "y": 633
+      },
+      {
+        "t": "b",
+        "tx": "EWAY BILL",
+        "x": 633,
+        "y": 682
+      },
+      {
+        "t": "a",
+        "tx": "How do I register with GST?",
+        "x": 774,
+        "y": 609
+      },
+      {
+        "t": "a",
+        "tx": "How do I apply for refund?",
+        "x": 774,
+        "y": 654
+      },
+      {
+        "t": "a",
+        "tx": "How do I file returns?",
+        "x": 774,
+        "y": 699
+      }
+    ]
+  }
+]

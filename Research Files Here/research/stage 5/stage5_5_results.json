@@ -1,0 +1,170 @@
+{
+  "responsive": [
+    {
+      "url": "https://github.com",
+      "desktop": {
+        "elements": 17,
+        "tokens": 443
+      },
+      "mobile": {
+        "elements": 13,
+        "tokens": 342
+      },
+      "only_desktop": [
+        "sign up",
+        "platform",
+        "pricing",
+        "solutions",
+        "open source",
+        "resources",
+        "enterprise"
+      ],
+      "only_mobile": [
+        "github features",
+        "toggle navigation"
+      ]
+    },
+    {
+      "url": "https://playwright.dev",
+      "desktop": {
+        "elements": 22,
+        "tokens": 569
+      },
+      "mobile": {
+        "elements": 13,
+        "tokens": 334
+      },
+      "only_desktop": [
+        "discord server",
+        "switch between dark and light mode (currently syst",
+        "playwright cli",
+        "playwright mcp",
+        "mcp",
+        "docs",
+        "node.js",
+        "search\nctrl\nk",
+        "api",
+        "cli"
+      ],
+      "only_mobile": [
+        "toggle navigation bar",
+        "search (control+k)"
+      ]
+    },
+    {
+      "url": "https://news.ycombinator.com",
+      "desktop": {
+        "elements": 141,
+        "tokens": 3797
+      },
+      "mobile": {
+        "elements": 93,
+        "tokens": 2484
+      },
+      "only_desktop": [
+        "the token compression illusion: why i'm skeptical",
+        "i told them forced consent was unlawful. 5 years l",
+        "7 hours ago",
+        "12 hours ago",
+        "bluewin.ch",
+        "w social, public institutions and the theater of e",
+        "nemoniac",
+        "show hn: are you in the weights?",
+        "109 comments",
+        "intheweights.com"
+      ],
+      "only_mobile": []
+    },
+    {
+      "url": "https://wizang.vercel.app",
+      "desktop": {
+        "elements": 10,
+        "tokens": 263
+      },
+      "mobile": {
+        "elements": 5,
+        "tokens": 138
+      },
+      "only_desktop": [
+        "documentation",
+        "platform",
+        "pricing",
+        "sign in",
+        "solutions"
+      ],
+      "only_mobile": []
+    }
+  ],
+  "spa": [
+    {
+      "url": "https://www.google.com/maps",
+      "strategies": {
+        "domcontentloaded": {
+          "status": "success",
+          "elapsed": 0.01,
+          "elements": 4,
+          "tokens": 104
+        },
+        "load": {
+          "status": "success",
+          "elapsed": 2.3,
+          "elements": 7,
+          "tokens": 191
+        },
+        "fixed_3s": {
+          "status": "success",
+          "elapsed": 3.0,
+          "elements": 7,
+          "tokens": 191
+        },
+        "fixed_5s": {
+          "status": "success",
+          "elapsed": 5.0,
+          "elements": 7,
+          "tokens": 191
+        },
+        "networkidle": {
+          "status": "timeout",
+          "elapsed": 15.01,
+          "elements": 20,
+          "tokens": 526
+        }
+      }
+    },
+    {
+      "url": "https://figma.com",
+      "strategies": {
+        "domcontentloaded": {
+          "status": "success",
+          "elapsed": 0.0,
+          "elements": 13,
+          "tokens": 334
+        },
+        "load": {
+          "status": "success",
+          "elapsed": 0.29,
+          "elements": 13,
+          "tokens": 334
+        },
+        "fixed_3s": {
+          "status": "success",
+          "elapsed": 3.0,
+          "elements": 17,
+          "tokens": 438
+        },
+        "fixed_5s": {
+          "status": "success",
+          "elapsed": 5.0,
+          "elements": 17,
+          "tokens": 438
+        },
+        "networkidle": {
+          "status": "timeout",
+          "elapsed": 15.01,
+          "elements": 17,
+          "tokens": 438
+        }
+      }
+    }
+  ]
+}

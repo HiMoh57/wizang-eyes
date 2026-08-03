@@ -1,0 +1,120 @@
+[
+  {
+    "url": "https://gstcouncil.gov.in",
+    "task": "Click Officers Login",
+    "expected": "OFFICER'S LOGIN",
+    "semantic": {
+      "success_rate": 0.0,
+      "avg_tokens": 1.0,
+      "avg_latency": 0.77,
+      "runs": [
+        {
+          "success": false,
+          "tokens": 1,
+          "latency": 0.46,
+          "pred": {
+            "action": "click",
+            "x": 0,
+            "y": 0,
+            "element": "Officers Login"
+          }
+        },
+        {
+          "success": false,
+          "tokens": 1,
+          "latency": 0.18,
+          "pred": {
+            "action": "click",
+            "x": 0,
+            "y": 0,
+            "element": "Officers Login"
+          }
+        },
+        {
+          "success": false,
+          "tokens": 1,
+          "latency": 1.66,
+          "pred": {
+            "action": "click",
+            "x": 0,
+            "y": 0,
+            "element": "Officers Login"
+          }
+        }
+      ]
+    },
+    "aria": {
+      "success_rate": 0.6666666666666666,
+      "avg_tokens": 16178.0,
+      "avg_latency": 15.78,
+      "runs": [
+        {
+          "success": true,
+          "tokens": 16178,
+          "latency": 1.23,
+          "pred": {
+            "action": "click",
+            "target": "Officer's Login"
+          }
+        },
+        {
+          "success": false,
+          "tokens": 16178,
+          "latency": 14.23,
+          "pred": {
+            "action": "click",
+            "target": "Officer\u2019s Login"
+          }
+        },
+        {
+          "success": true,
+          "tokens": 16178,
+          "latency": 31.88,
+          "pred": {
+            "action": "click",
+            "target": "Officer's Login"
+          }
+        }
+      ]
+    },
+    "screenshot": {
+      "success_rate": 1.0,
+      "avg_latency": 2.96,
+      "runs": [
+        {
+          "success": true,
+          "tokens": 1334,
+          "latency": 0.76,
+          "pred": {
+            "action": "click",
+            "x": 784,
+            "y": 153,
+            "element": "Officer's Login"
+          }
+        },
+        {
+          "success": true,
+          "tokens": 1334,
+          "latency": 3.58,
+          "pred": {
+            "action": "click",
+            "x": 763,
+            "y": 150,
+            "element": "Officer's Login"
+          }
+        },
+        {
+          "success": true,
+          "tokens": 1334,
+          "latency": 4.55,
+          "pred": {
+            "action": "click",
+            "x": 795,
+            "y": 150,
+            "element": "Officer's Login"
+          }
+        }
+      ]
+    }
+  }
+]
