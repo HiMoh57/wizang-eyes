@@ -70,7 +70,9 @@ async def perceive_endpoint(request: PerceiveRequest, api_key: str = Depends(ver
             viewport_height=request.viewport_height,
             include_frames=request.include_frames,
             extra_wait_ms=request.extra_wait_ms,
-            max_text_length=request.max_text_length
+            max_text_length=request.max_text_length,
+            include_screenshot=request.include_screenshot,
+            include_aria=request.include_aria
         )
         
         elapsed_ms = int((time.time() - start_time) * 1000)

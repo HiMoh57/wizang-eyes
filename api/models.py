@@ -8,6 +8,15 @@ class ElementResponse(BaseModel):
     x: int
     y: int
 
+class TimingBreakdown(BaseModel):
+    acquire_ms: float = 0
+    navigate_ms: float = 0
+    wait_ms: float = 0
+    extract_ms: float = 0
+    screenshot_ms: float = 0
+    aria_ms: float = 0
+    total_ms: float = 0
+
 class PerceiveRequest(BaseModel):
     url: str
     viewport_width: int = 1280
@@ -15,6 +24,8 @@ class PerceiveRequest(BaseModel):
     include_frames: bool = True
     extra_wait_ms: int = 3000
     max_text_length: int = 80
+    include_screenshot: bool = False
+    include_aria: bool = False
 
 class PerceiveResponse(BaseModel):
     url: str
@@ -24,6 +35,11 @@ class PerceiveResponse(BaseModel):
     tokens: int
     extraction_time_ms: float
     errors: List[str] = []
+    timing: Optional[TimingBreakdown] = None
+    screenshot_base64: Optional[str] = None
+    aria_snapshot: Optional[str] = None
+    aria_tokens: Optional[int] = None
+    comparison: Optional[Dict[str, Any]] = None
 
 class GroundRequest(BaseModel):
     intent: str
