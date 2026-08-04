@@ -122,9 +122,19 @@ async def perceive(
         t0 = time.time()
         if include_aria:
             try:
-                aria_tree = await page.accessibility.snapshot()
-                aria_text = json.dumps(aria_tree, indent=2) if aria_tree else ""
+                # Modern Playwright: use aria_snapshot() on locator
+                aria_text = await page.locator("body").aria_snapshot()
                 aria_token_count = count_tokens(aria_text) if aria_text else 0
+            except AttributeError:
+                try:
+                    # Fallback: use CDP to get accessibility tree
+                    cdp = await context.new_cdp_session(page)
+                    tree = await cdp.send("Accessibility.getFullAXTree")
+                    aria_text = json.dumps(tree, indent=2) if tree else ""
+                    aria_token_count = count_tokens(aria_text) if aria_text else 0
+                    await cdp.detach()
+                except Exception as e2:
+                    errors.append(f"ARIA fallback error: {e2}")
             except Exception as e:
                 errors.append(f"ARIA snapshot error: {e}")
         t_aria = (time.time() - t0) * 1000
