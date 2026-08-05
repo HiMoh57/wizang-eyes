@@ -1,13 +1,314 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>website</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wizang EYES — Machine-Native Perception Infrastructure for AI Agents</title>
+  <meta name="description" content="Infrastructure that converts web pages into deterministic semantic maps for AI agents. Reduce LLM browser context by up to 80% with <15ms extraction latency.">
+  <link rel="stylesheet" href="src/index.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">
+          <span>WIZANG EYES</span>
+          <span class="logo-badge">
+            <span class="status-dot"></span> V1 LIVE
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#problem">Problem</a>
+          <a href="#solution">Pipeline</a>
+          <a href="#benchmark">Benchmark</a>
+          <a href="#api">API Spec</a>
+          <a href="#why">Architecture</a>
+          <button class="btn btn-primary btn-sm" onclick="openModal()">Request Access</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-tag">BROWSER AGENT INFRASTRUCTURE</span>
+      <h1>Machine-native browser perception for AI agents.</h1>
+      <p class="lead">
+        Reduce browser context by up to 80% while making agents more reliable. Convert raw web pages into deterministic semantic maps in under 15 milliseconds.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="openModal()">Request Access</button>
+        <a href="#api" class="btn btn-secondary">View API Reference</a>
+      </div>
+      <div class="hero-subtext">
+        Infrastructure that converts web pages into deterministic semantic maps for AI agents.
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. The Problem -->
+  <section id="problem">
+    <div class="container">
+      <h2 class="section-title">Browser agents weren't built for the web they use.</h2>
+      <p class="section-subtitle">Existing browser representation pipelines waste context and break during execution.</p>
+      
+      <div class="problem-grid">
+        <div class="card">
+          <div class="card-icon">❌ VISION-BASED</div>
+          <h3>Multimodal Screenshots</h3>
+          <ul>
+            <li>High cost (~1,165 tokens per 1024x768 frame)</li>
+            <li>No DOM element identity or text bounding boxes</li>
+            <li>Fails on subtle UI states and long scrollable pages</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">❌ ARIA SNAPSHOTS</div>
+          <h3>Accessibility Trees</h3>
+          <ul>
+            <li>Thousands of unnecessary text tokens</li>
+            <li>Hidden DOM noise & image carousel spam</li>
+            <li>Inconsistent output across different browsers</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">❌ BROWSER AUTOMATION</div>
+          <h3>Raw Scripting</h3>
+          <ul>
+            <li>Fragile to DOM layout shifts</li>
+            <li>Breaks on popups, overlays & loading states</li>
+            <li>Low execution reliability in production</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. The Solution (Pipeline Flow) -->
+  <section id="solution">
+    <div class="container">
+      <h2 class="section-title">The Execution Pipeline</h2>
+      <p class="section-subtitle">Deterministic perception and execution infrastructure for browser agents.</p>
+      
+      <div class="pipeline-container">
+        <div class="pipeline-flow">
+          <div class="pipeline-node">Agent</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node accent">/perceive</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node">Semantic Map</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node accent">/ground</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node">Coordinates (x,y)</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node accent">/validate</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node">Execute</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node accent">/recover</div>
+          <div class="pipeline-arrow">➔</div>
+          <div class="pipeline-node" style="border-color: var(--accent-emerald); color: var(--accent-emerald);">Success</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Benchmark Section -->
+  <section id="benchmark">
+    <div class="container">
+      <h2 class="section-title">Repeatable Benchmark Suite</h2>
+      <p class="section-subtitle">Empirical token savings and extraction latency measured across diverse production web targets.</p>
+      
+      <div class="benchmark-table-wrapper">
+        <table class="benchmark-table">
+          <thead>
+            <tr>
+              <th>Target Site</th>
+              <th>EYES Tokens</th>
+              <th>ARIA Tokens</th>
+              <th>Token Savings</th>
+              <th>Vision (GPT-4o)</th>
+              <th>Extraction Latency</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>google.com</code></td>
+              <td><strong>807</strong></td>
+              <td>3,200</td>
+              <td><span class="badge-savings">74.7% SAVINGS</span></td>
+              <td>1,165 tokens</td>
+              <td><strong>9.2 ms</strong></td>
+            </tr>
+            <tr>
+              <td><code>wizang.vercel.app</code></td>
+              <td><strong>482</strong></td>
+              <td>1,293</td>
+              <td><span class="badge-savings">62.7% SAVINGS</span></td>
+              <td>1,165 tokens</td>
+              <td><strong>8.1 ms</strong></td>
+            </tr>
+            <tr>
+              <td><code>news.ycombinator.com</code></td>
+              <td><strong>420</strong></td>
+              <td>1,850</td>
+              <td><span class="badge-savings">77.3% SAVINGS</span></td>
+              <td>1,165 tokens</td>
+              <td><strong>11.2 ms</strong></td>
+            </tr>
+            <tr>
+              <td><code>gstcouncil.gov.in</code></td>
+              <td><strong>1,882</strong></td>
+              <td>11,520</td>
+              <td><span class="badge-savings">83.7% SAVINGS</span></td>
+              <td>1,165 tokens</td>
+              <td><strong>12.0 ms</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. API Section + Interactive Live Playground -->
+  <section id="api">
+    <div class="container">
+      <h2 class="section-title">API Reference & Live Playground</h2>
+      <p class="section-subtitle">One endpoint replaces your entire web perception stack.</p>
+
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+          </div>
+          <div class="terminal-title">POST /v1/perceive</div>
+          <div style="font-size: 11px; color: var(--accent-emerald); font-family: var(--font-mono);">200 OK</div>
+        </div>
+
+        <div class="terminal-body">
+          <!-- Playground Live Input -->
+          <div class="playground-box">
+            <input type="text" id="targetUrlInput" class="playground-input" value="https://news.ycombinator.com" placeholder="Enter web URL to perceive...">
+            <button class="btn btn-primary btn-sm" onclick="runLivePerceive()" id="runBtn">Run Live Perception</button>
+          </div>
+
+          <pre><code id="jsonOutput">{
+  "url": "https://news.ycombinator.com",
+  "elements": [
+    { "t": "link", "tx": "Hacker News", "x": 18, "y": 12 },
+    { "t": "link", "tx": "new", "x": 140, "y": 12 },
+    { "t": "link", "tx": "login", "x": 1180, "y": 12 }
+  ],
+  "element_count": 30,
+  "tokens": 420,
+  "extraction_time_ms": 11.2,
+  "timing": {
+    "acquire_ms": 0.1,
+    "navigate_ms": 1400.0,
+    "wait_ms": 2000.0,
+    "extract_ms": 11.2,
+    "total_ms": 3411.3
+  }
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Why EYES -->
+  <section id="why">
+    <div class="container">
+      <h2 class="section-title">Built for Production Reliability</h2>
+      <p class="section-subtitle">Four core primitives powering deterministic browser automation.</p>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <h4>Semantic Maps</h4>
+          <p>Understand complex web pages in under 15ms without sending heavy screenshots to visual LLMs.</p>
+        </div>
+        <div class="why-card">
+          <h4>Algorithmic Grounding</h4>
+          <p>Convert natural language intents into exact pixel <code>(x, y)</code> clicking coordinates without LLM latency.</p>
+        </div>
+        <div class="why-card">
+          <h4>Action Validation</h4>
+          <p>Verify DOM interactability and state shifts before and after every execution step.</p>
+        </div>
+        <div class="why-card">
+          <h4>Heuristic Recovery</h4>
+          <p>Automatically dismiss popups, detect layout shifts, and recover from broken navigation steps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Built For -->
+  <section id="built-for">
+    <div class="container">
+      <h2 class="section-title">Target Systems</h2>
+      <p class="section-subtitle">Designed specifically for engineers building machine-native web automation.</p>
+
+      <div class="built-grid">
+        <div class="category-tag">Browser Agents</div>
+        <div class="category-tag">AI Employees</div>
+        <div class="category-tag">Enterprise Automation</div>
+        <div class="category-tag">Agent Frameworks</div>
+        <div class="category-tag">Computer Use Systems</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-box">
+        <h2>Building browser agents?</h2>
+        <p>Become a design partner. Integrate Wizang EYES in under 10 minutes.</p>
+        <button class="btn btn-primary" onclick="openModal()">Request Access</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Wizang AI — Machine-Native Perception Infrastructure</p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <h3 style="font-size: 18px; margin-bottom: 6px;">Request Design Partner Access</h3>
+      <p style="font-size: 13px; color: var(--text-secondary); margin-bottom: 20px;">Evaluating Wizang EYES for your agent pipeline? Get immediate API key access.</p>
+
+      <form id="accessForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label>WORK EMAIL</label>
+          <input type="email" class="form-control" required placeholder="founder@company.com" id="emailInput">
+        </div>
+        <div class="form-group">
+          <label>COMPANY / PROJECT NAME</label>
+          <input type="text" class="form-control" required placeholder="Acme AI Agent Corp" id="companyInput">
+        </div>
+        <div class="form-group">
+          <label>CURRENT AGENT STACK / USE CASE</label>
+          <textarea class="form-control" rows="3" placeholder="Building a web browsing agent using Playwright + Claude 3.5..." id="usecaseInput"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 8px;">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
 </html>

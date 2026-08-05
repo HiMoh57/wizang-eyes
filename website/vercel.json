@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "wizang-eyes-website",
+  "cleanUrls": true,
+  "routes": [
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}
