@@ -97,8 +97,11 @@ class HealthResponse(BaseModel):
     pool_available: int
 
 class ErrorResponse(BaseModel):
-    error: str
-    detail: str
+    code: str = Field(..., description="Standardized error code (e.g. INVALID_URL, SSRF_BLOCKED, TIMEOUT)")
+    message: str = Field(..., description="Human readable summary of the error")
+    detail: Optional[str] = Field(None, description="Detailed stack or cause info")
+    request_id: Optional[str] = Field(None, description="Trace ID for debugging")
+
 
 class UsageResponse(BaseModel):
     api_key_prefix: str
