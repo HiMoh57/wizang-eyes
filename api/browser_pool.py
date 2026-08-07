@@ -32,10 +32,27 @@ class BrowserPool:
             ]
         )
         for _ in range(self.size):
-            ctx = await self.browser.new_context()
+            ctx = await self._create_stealth_context()
             self.usage_counts[ctx] = 0
             await self.pool.put(ctx)
         self._started = True
+
+    async def _create_stealth_context(self, viewport: dict | None = None) -> BrowserContext:
+        from api.fidelity import DEFAULT_USER_AGENT, DEFAULT_HEADERS, apply_fidelity_to_context
+        vp = viewport or {"width": 1280, "height": 800}
+        ctx = await self.browser.new_context(
+            viewport=vp,
+            user_agent=DEFAULT_USER_AGENT,
+            locale="en-US",
+            timezone_id="America/New_York",
+            extra_http_headers=DEFAULT_HEADERS,
+            has_touch=False,
+            is_mobile=False,
+            device_scale_factor=1,
+        )
+        await apply_fidelity_to_context(ctx)
+        return ctx
+
 
     async def _ensure_healthy_browser(self):
         """Restarts Chromium browser instance if it disconnected or crashed."""
@@ -100,7 +117,7 @@ class BrowserPool:
                 pass
             self.usage_counts.pop(ctx, None)
             try:
-                new_ctx = await self.browser.new_context()
+                new_ctx = await self._create_stealth_context()
                 self.usage_counts[new_ctx] = 0
                 await self.pool.put(new_ctx)
             except Exception as e:

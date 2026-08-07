@@ -185,10 +185,13 @@ async def perceive_endpoint(
         include_frames=request_data.include_frames,
         extra_wait_ms=request_data.extra_wait_ms,
         max_text_length=request_data.max_text_length,
+        block_media=request_data.block_media,
+        wait_until=request_data.wait_until,
         include_screenshot=request_data.include_screenshot,
         include_aria=request_data.include_aria
     )
     return result
+
 
 
 @app.post("/v1/ground", response_model=GroundResponse)

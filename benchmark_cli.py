@@ -27,19 +27,38 @@ async def run_single_benchmark(url: str) -> Dict[str, Any]:
     from terazap_eyes.extractor import _extract_from_frame
 
     print(f"[*] Benchmarking: {url}...")
+    from api.fidelity import (
+        DEFAULT_USER_AGENT, DEFAULT_HEADERS,
+        apply_fidelity_to_context, setup_resource_blocking,
+        wait_for_dom_stability
+    )
+
+    print(f"[*] Benchmarking: {url}...")
     async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=True)
-        context = await browser.new_context(viewport={"width": 1280, "height": 800})
+        browser = await p.chromium.launch(
+            headless=True,
+            args=["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage", "--disable-gpu"]
+        )
+        context = await browser.new_context(
+            viewport={"width": 1280, "height": 800},
+            user_agent=DEFAULT_USER_AGENT,
+            locale="en-US",
+            timezone_id="America/New_York",
+            extra_http_headers=DEFAULT_HEADERS,
+        )
+        await apply_fidelity_to_context(context)
         page = await context.new_page()
+        await setup_resource_blocking(page, block_media=True)
 
         t_start = time.time()
         try:
-            await page.goto(url, wait_until="load", timeout=20000)
+            await page.goto(url, wait_until="domcontentloaded", timeout=15000)
         except Exception:
             pass
 
-        await page.wait_for_timeout(2000)
+        await wait_for_dom_stability(page, max_timeout_ms=500, poll_interval_ms=50)
         nav_time_ms = round((time.time() - t_start) * 1000, 1)
+
 
         # 1. EYES Perception
         t0 = time.time()

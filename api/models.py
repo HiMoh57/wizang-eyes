@@ -22,10 +22,13 @@ class PerceiveRequest(BaseModel):
     viewport_width: int = 1280
     viewport_height: int = 800
     include_frames: bool = True
-    extra_wait_ms: int = 3000
+    extra_wait_ms: int = 0
     max_text_length: int = 80
+    block_media: bool = True
+    wait_until: str = "domcontentloaded"
     include_screenshot: bool = False
     include_aria: bool = False
+
 
 class PerceiveResponse(BaseModel):
     url: str

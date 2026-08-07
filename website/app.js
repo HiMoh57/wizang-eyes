@@ -39,9 +39,12 @@ async function runLivePerceive() {
       body: JSON.stringify({
         url: targetUrl,
         include_frames: true,
-        extra_wait_ms: 2000
+        extra_wait_ms: 0,
+        block_media: true,
+        wait_until: "domcontentloaded"
       })
     });
+
 
     if (!res.ok) {
       const errData = await res.json();
