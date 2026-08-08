@@ -260,8 +260,15 @@ async def extract(
         await apply_fidelity_to_context(context)
         page = await context.new_page()
 
+        if viewport_width and viewport_height:
+            try:
+                await page.set_viewport_size({"width": viewport_width, "height": viewport_height})
+            except Exception:
+                pass
+
         if block_media:
             await setup_resource_blocking(page, block_media=True)
+
 
         try:
             await page.goto(url, wait_until=wait_until, timeout=15000)

@@ -76,9 +76,17 @@ async def perceive(
     try:
         page = await context.new_page()
 
+        # Explicitly set page viewport to match user request (overrides pool default)
+        if viewport_width and viewport_height:
+            try:
+                await page.set_viewport_size({"width": viewport_width, "height": viewport_height})
+            except Exception as e_vp:
+                errors.append(f"Viewport resize error: {e_vp}")
+
         # --- Setup Resource & Tracker Blocking ---
         if block_media:
             await setup_resource_blocking(page, block_media=True)
+
 
         # --- Navigate with domcontentloaded ---
         t0 = time.time()
