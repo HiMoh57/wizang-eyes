@@ -25,7 +25,7 @@ class PerceiveRequest(BaseModel):
     extra_wait_ms: int = 0
     max_text_length: int = 80
     block_media: bool = True
-    wait_until: str = "domcontentloaded"
+    wait_until: str = "load"
     include_screenshot: bool = False
     include_aria: bool = False
 

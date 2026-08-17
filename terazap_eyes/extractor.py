@@ -220,7 +220,7 @@ async def extract(
     viewport_height: int = 800,
     extra_wait_ms: int = 0,
     block_media: bool = True,
-    wait_until: str = "domcontentloaded",
+    wait_until: str = "load",
 ) -> SemanticMap:
     """
     Extract a semantic map from a URL.
@@ -233,7 +233,7 @@ async def extract(
         viewport_height: Default 800.
         extra_wait_ms:   Fixed wait after load (0 = adaptive fast DOM stability).
         block_media:     Aborts image/font/tracking downloads to cut latency by 70%.
-        wait_until:      Defaults to domcontentloaded for high-speed rendering.
+        wait_until:      Defaults to "load" for correct CSS rendering & coordinate accuracy.
 
     Returns:
         SemanticMap with elements and metadata.

@@ -41,7 +41,7 @@ async function runLivePerceive() {
         include_frames: true,
         extra_wait_ms: 0,
         block_media: true,
-        wait_until: "domcontentloaded"
+        wait_until: "load"
       })
     });
 

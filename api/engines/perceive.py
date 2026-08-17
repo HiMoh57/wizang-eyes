@@ -45,7 +45,7 @@ async def perceive(
     extra_wait_ms: int = 0,
     max_text_length: int = 80,
     block_media: bool = True,
-    wait_until: str = "domcontentloaded",
+    wait_until: str = "load",
     include_screenshot: bool = False,
     include_aria: bool = False,
 ) -> PerceiveResult:
@@ -54,8 +54,8 @@ async def perceive(
     
     Optimizations applied:
       - block_media: Aborts heavy image/font/tracking downloads (cuts load time by 60-80%)
-      - wait_until: Defaults to domcontentloaded for near-instant rendering
-      - Adaptive DOM stability check (50ms polling, max 400ms) replacing 3s hardcoded sleeps
+      - wait_until: Defaults to "load" for correct CSS rendering & coordinate accuracy
+      - Adaptive DOM stability check (50ms polling, max 500ms) for SPA content
       - Modular stealth fingerprinting active on every BrowserContext
     """
     t_start = time.time()
@@ -88,12 +88,18 @@ async def perceive(
             await setup_resource_blocking(page, block_media=True)
 
 
-        # --- Navigate with domcontentloaded ---
+        # --- Navigate ---
+        # When screenshots are requested, upgrade to "load" so CSS/stylesheets
+        # finish downloading before capture. Otherwise keep fast domcontentloaded.
+        effective_wait = wait_until
+        if include_screenshot and wait_until == "domcontentloaded":
+            effective_wait = "load"
+
         t0 = time.time()
         try:
-            await page.goto(url, wait_until=wait_until, timeout=15000)
+            await page.goto(url, wait_until=effective_wait, timeout=15000)
         except Exception as e:
-            # Fallback to load if domcontentloaded throws an edge case
+            # Fallback to load if primary wait strategy throws
             try:
                 await page.goto(url, wait_until="load", timeout=10000)
             except Exception as e2:
