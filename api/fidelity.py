@@ -25,11 +25,13 @@ DEFAULT_HEADERS = {
     "sec-ch-ua-mobile": "?0",
     "sec-ch-ua-platform": '"Windows"',
     "accept-language": "en-US,en;q=0.9",
-    "sec-fetch-dest": "document",
-    "sec-fetch-mode": "navigate",
-    "sec-fetch-site": "none",
-    "sec-fetch-user": "?1",
     "upgrade-insecure-requests": "1",
+    # NOTE: sec-fetch-dest, sec-fetch-mode, sec-fetch-site, sec-fetch-user are
+    # intentionally OMITTED. These are Forbidden headers that the browser sets
+    # automatically per request type (document for navigation, style for CSS,
+    # script for JS, etc.). Setting them globally via extra_http_headers overrides
+    # the browser's correct values and causes CDNs to reject CSS/JS subrequests,
+    # rendering pages without styles.
 }
 
 # Blockable Media & Tracking Extensions to cut 60-80% navigation latency
