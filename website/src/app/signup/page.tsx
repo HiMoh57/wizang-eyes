@@ -8,7 +8,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
-import { Eye, Loader2, ArrowLeft, CheckCircle2 } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { Eye, Loader2, ArrowLeft, CheckCircle2, ShieldAlert } from "lucide-react";
 
 function GithubIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -34,42 +35,62 @@ export default function SignupPage() {
     setLoading(true);
     setError(null);
 
-    const supabase = createClient();
-    const { data, error } = await supabase.auth.signUp({
-      email,
-      password,
-      options: {
-        data: { company },
-      },
-    });
-
-    if (error) {
-      setError(error.message);
+    const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+    if (!anonKey || anonKey === "your-supabase-anon-key") {
+      setError("Supabase Anon Key is missing. Please add NEXT_PUBLIC_SUPABASE_ANON_KEY to website/.env.local and Vercel settings.");
       setLoading(false);
-    } else {
-      if (data.session) {
-        router.push("/dashboard");
-        router.refresh();
-      } else {
-        setSuccess(true);
+      return;
+    }
+
+    try {
+      const supabase = createClient();
+      const { data, error } = await supabase.auth.signUp({
+        email,
+        password,
+        options: {
+          data: { company },
+        },
+      });
+
+      if (error) {
+        setError(error.message);
         setLoading(false);
+      } else {
+        if (data.session) {
+          router.push("/dashboard");
+          router.refresh();
+        } else {
+          setSuccess(true);
+          setLoading(false);
+        }
       }
+    } catch (err: any) {
+      setError(err.message || "An error occurred during account registration.");
+      setLoading(false);
     }
   };
 
   const handleGithubLogin = async () => {
     setGithubLoading(true);
-    const supabase = createClient();
-    await supabase.auth.signInWithOAuth({
-      provider: "github",
-      options: {
-        redirectTo: `${window.location.origin}/dashboard`,
-      },
-    });
+    try {
+      const supabase = createClient();
+      await supabase.auth.signInWithOAuth({
+        provider: "github",
+        options: {
+          redirectTo: `${window.location.origin}/dashboard`,
+        },
+      });
+    } catch (err: any) {
+      setError(err.message || "Failed to initiate GitHub signup.");
+      setGithubLoading(false);
+    }
   };
 
   return (
-    <div className="min-h-screen flex flex-col justify-center items-center px-4 bg-background relative selection:bg-primary selection:text-primary-foreground">
+    <div className="min-h-screen flex flex-col justify-center items-center px-4 bg-background relative selection:bg-primary selection:text-primary-foreground overflow-hidden">
+      {/* Background Orbs */}
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-primary/10 blur-[140px] rounded-full pointer-events-none" />
+
       <Link
         href="/"
         className="absolute top-6 left-6 inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
@@ -78,28 +99,31 @@ export default function SignupPage() {
         Back to Home
       </Link>
 
-      <div className="w-full max-w-md space-y-6">
+      <div className="w-full max-w-md space-y-6 relative z-10">
         <div className="flex flex-col items-center text-center space-y-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-md">
-            <Eye className="h-5 w-5" />
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-lg shadow-primary/20">
+            <Eye className="h-6 w-6" />
           </div>
-          <h1 className="text-2xl font-bold tracking-tight">Create Developer Account</h1>
-          <p className="text-xs text-muted-foreground">
-            Get instant access to Wizang EYES API keys and 1,000 free requests/month
+          <div className="flex items-center gap-2 pt-1">
+            <h1 className="text-2xl font-extrabold tracking-tight">Create Developer Account</h1>
+          </div>
+          <p className="text-xs text-muted-foreground max-w-xs">
+            Instant access to Wizang EYES API keys and 1,000 free perception requests/month
           </p>
         </div>
 
-        <Card className="border-border/60 bg-card/60 backdrop-blur-xl shadow-xl">
+        <Card className="border-border/60 bg-card/60 backdrop-blur-xl shadow-2xl">
           <CardHeader className="space-y-1 pb-4">
             <CardTitle className="text-lg">Sign Up</CardTitle>
             <CardDescription className="text-xs">
-              Start building coordinate-grounded browser agents in under 2 minutes
+              Start building coordinate-grounded browser agents in 2 minutes
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
             {error && (
-              <div className="p-3 text-xs rounded border border-destructive/30 bg-destructive/10 text-destructive font-medium">
-                {error}
+              <div className="p-3 text-xs rounded-lg border border-destructive/30 bg-destructive/10 text-destructive font-medium flex items-start gap-2 leading-relaxed">
+                <ShieldAlert className="h-4 w-4 shrink-0 mt-0.5" />
+                <span>{error}</span>
               </div>
             )}
 
@@ -107,8 +131,8 @@ export default function SignupPage() {
               <div className="p-4 text-center space-y-3">
                 <CheckCircle2 className="h-10 w-10 text-emerald-500 mx-auto" />
                 <h3 className="text-sm font-semibold">Verification Email Sent</h3>
-                <p className="text-xs text-muted-foreground">
-                  We sent a confirmation link to <span className="font-mono font-medium text-foreground">{email}</span>. Please check your inbox to activate your account.
+                <p className="text-xs text-muted-foreground leading-relaxed">
+                  We sent a confirmation link to <span className="font-mono font-medium text-foreground">{email}</span>. Click the link in your email to activate your account.
                 </p>
                 <Button asChild variant="outline" size="sm" className="w-full mt-2">
                   <Link href="/login">Return to Login</Link>
@@ -119,7 +143,7 @@ export default function SignupPage() {
                 <Button
                   variant="outline"
                   type="button"
-                  className="w-full gap-2 border-border/80"
+                  className="w-full gap-2 border-border/80 h-10 text-xs font-medium"
                   onClick={handleGithubLogin}
                   disabled={githubLoading || loading}
                 >
@@ -135,14 +159,14 @@ export default function SignupPage() {
                   <div className="absolute inset-0 flex items-center">
                     <span className="w-full border-t border-border/50" />
                   </div>
-                  <span className="relative bg-card px-2 text-[10px] uppercase text-muted-foreground">
+                  <span className="relative bg-card px-2 text-[10px] uppercase text-muted-foreground font-mono">
                     Or register with email
                   </span>
                 </div>
 
                 <form onSubmit={handleSignup} className="space-y-4">
                   <div className="space-y-2">
-                    <Label htmlFor="email">Work Email</Label>
+                    <Label htmlFor="email" className="text-xs font-medium">Work Email</Label>
                     <Input
                       id="email"
                       type="email"
@@ -150,24 +174,24 @@ export default function SignupPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       required
-                      className="bg-background/50"
+                      className="bg-background/50 h-10 text-xs"
                     />
                   </div>
 
                   <div className="space-y-2">
-                    <Label htmlFor="company">Company / Project (Optional)</Label>
+                    <Label htmlFor="company" className="text-xs font-medium">Company / Project (Optional)</Label>
                     <Input
                       id="company"
                       type="text"
                       placeholder="Acme AI Labs"
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
-                      className="bg-background/50"
+                      className="bg-background/50 h-10 text-xs"
                     />
                   </div>
 
                   <div className="space-y-2">
-                    <Label htmlFor="password">Password</Label>
+                    <Label htmlFor="password" className="text-xs font-medium">Password</Label>
                     <Input
                       id="password"
                       type="password"
@@ -176,11 +200,11 @@ export default function SignupPage() {
                       onChange={(e) => setPassword(e.target.value)}
                       required
                       minLength={8}
-                      className="bg-background/50"
+                      className="bg-background/50 h-10 text-xs"
                     />
                   </div>
 
-                  <Button type="submit" className="w-full" disabled={loading}>
+                  <Button type="submit" className="w-full h-10 text-xs font-semibold shadow-md shadow-primary/20" disabled={loading}>
                     {loading ? (
                       <Loader2 className="h-4 w-4 animate-spin" />
                     ) : (
@@ -193,7 +217,7 @@ export default function SignupPage() {
           </CardContent>
           <CardFooter className="flex justify-center border-t border-border/40 pt-4 text-xs text-muted-foreground">
             Already have an account?{" "}
-            <Link href="/login" className="text-primary font-medium hover:underline ml-1">
+            <Link href="/login" className="text-primary font-semibold hover:underline ml-1">
               Sign In
             </Link>
           </CardFooter>

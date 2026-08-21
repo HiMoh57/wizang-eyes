@@ -8,7 +8,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
-import { Eye, Loader2, ArrowLeft } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { Eye, Loader2, ArrowLeft, ShieldAlert, Sparkles } from "lucide-react";
 
 function GithubIcon(props: React.SVGProps<SVGSVGElement>) {
   return (
@@ -32,34 +33,54 @@ export default function LoginPage() {
     setLoading(true);
     setError(null);
 
-    const supabase = createClient();
-    const { error } = await supabase.auth.signInWithPassword({
-      email,
-      password,
-    });
-
-    if (error) {
-      setError(error.message);
+    const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+    if (!anonKey || anonKey === "your-supabase-anon-key") {
+      setError("Supabase Anon Key is missing. Please add NEXT_PUBLIC_SUPABASE_ANON_KEY to website/.env.local and Vercel settings.");
       setLoading(false);
-    } else {
-      router.push("/dashboard");
-      router.refresh();
+      return;
+    }
+
+    try {
+      const supabase = createClient();
+      const { error } = await supabase.auth.signInWithPassword({
+        email,
+        password,
+      });
+
+      if (error) {
+        setError(error.message);
+        setLoading(false);
+      } else {
+        router.push("/dashboard");
+        router.refresh();
+      }
+    } catch (err: any) {
+      setError(err.message || "An error occurred during sign in.");
+      setLoading(false);
     }
   };
 
   const handleGithubLogin = async () => {
     setGithubLoading(true);
-    const supabase = createClient();
-    await supabase.auth.signInWithOAuth({
-      provider: "github",
-      options: {
-        redirectTo: `${window.location.origin}/dashboard`,
-      },
-    });
+    try {
+      const supabase = createClient();
+      await supabase.auth.signInWithOAuth({
+        provider: "github",
+        options: {
+          redirectTo: `${window.location.origin}/dashboard`,
+        },
+      });
+    } catch (err: any) {
+      setError(err.message || "Failed to initiate GitHub login.");
+      setGithubLoading(false);
+    }
   };
 
   return (
-    <div className="min-h-screen flex flex-col justify-center items-center px-4 bg-background relative selection:bg-primary selection:text-primary-foreground">
+    <div className="min-h-screen flex flex-col justify-center items-center px-4 bg-background relative selection:bg-primary selection:text-primary-foreground overflow-hidden">
+      {/* Background Orbs */}
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-primary/10 blur-[140px] rounded-full pointer-events-none" />
+
       <Link
         href="/"
         className="absolute top-6 left-6 inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
@@ -68,35 +89,41 @@ export default function LoginPage() {
         Back to Home
       </Link>
 
-      <div className="w-full max-w-md space-y-6">
+      <div className="w-full max-w-md space-y-6 relative z-10">
         <div className="flex flex-col items-center text-center space-y-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-md">
-            <Eye className="h-5 w-5" />
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-lg shadow-primary/20">
+            <Eye className="h-6 w-6" />
           </div>
-          <h1 className="text-2xl font-bold tracking-tight">Welcome Back</h1>
-          <p className="text-xs text-muted-foreground">
-            Sign in to manage your Wizang EYES API keys and access telemetry
+          <div className="flex items-center gap-2 pt-1">
+            <h1 className="text-2xl font-extrabold tracking-tight">Welcome Back</h1>
+            <Badge variant="outline" className="border-primary/30 text-primary font-mono text-[10px]">
+              CONSOLE
+            </Badge>
+          </div>
+          <p className="text-xs text-muted-foreground max-w-xs">
+            Access your Wizang EYES API keys, monthly quotas, and request telemetry
           </p>
         </div>
 
-        <Card className="border-border/60 bg-card/60 backdrop-blur-xl shadow-xl">
+        <Card className="border-border/60 bg-card/60 backdrop-blur-xl shadow-2xl">
           <CardHeader className="space-y-1 pb-4">
             <CardTitle className="text-lg">Sign In</CardTitle>
             <CardDescription className="text-xs">
-              Enter your credentials to access your developer console
+              Enter your developer credentials below
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
             {error && (
-              <div className="p-3 text-xs rounded border border-destructive/30 bg-destructive/10 text-destructive font-medium">
-                {error}
+              <div className="p-3 text-xs rounded-lg border border-destructive/30 bg-destructive/10 text-destructive font-medium flex items-start gap-2 leading-relaxed">
+                <ShieldAlert className="h-4 w-4 shrink-0 mt-0.5" />
+                <span>{error}</span>
               </div>
             )}
 
             <Button
               variant="outline"
               type="button"
-              className="w-full gap-2 border-border/80"
+              className="w-full gap-2 border-border/80 h-10 text-xs font-medium"
               onClick={handleGithubLogin}
               disabled={githubLoading || loading}
             >
@@ -112,14 +139,14 @@ export default function LoginPage() {
               <div className="absolute inset-0 flex items-center">
                 <span className="w-full border-t border-border/50" />
               </div>
-              <span className="relative bg-card px-2 text-[10px] uppercase text-muted-foreground">
+              <span className="relative bg-card px-2 text-[10px] uppercase text-muted-foreground font-mono">
                 Or with email
               </span>
             </div>
 
             <form onSubmit={handleLogin} className="space-y-4">
               <div className="space-y-2">
-                <Label htmlFor="email">Email address</Label>
+                <Label htmlFor="email" className="text-xs font-medium">Email address</Label>
                 <Input
                   id="email"
                   type="email"
@@ -127,37 +154,35 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required
-                  className="bg-background/50"
+                  className="bg-background/50 h-10 text-xs"
                 />
               </div>
 
               <div className="space-y-2">
-                <div className="flex items-center justify-between">
-                  <Label htmlFor="password">Password</Label>
-                </div>
+                <Label htmlFor="password" className="text-xs font-medium">Password</Label>
                 <Input
                   id="password"
                   type="password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   required
-                  className="bg-background/50"
+                  className="bg-background/50 h-10 text-xs"
                 />
               </div>
 
-              <Button type="submit" className="w-full" disabled={loading}>
+              <Button type="submit" className="w-full h-10 text-xs font-semibold shadow-md shadow-primary/20" disabled={loading}>
                 {loading ? (
                   <Loader2 className="h-4 w-4 animate-spin" />
                 ) : (
-                  "Sign In"
+                  "Sign In to Console"
                 )}
               </Button>
             </form>
           </CardContent>
           <CardFooter className="flex justify-center border-t border-border/40 pt-4 text-xs text-muted-foreground">
             Don&apos;t have an account?{" "}
-            <Link href="/signup" className="text-primary font-medium hover:underline ml-1">
-              Sign Up
+            <Link href="/signup" className="text-primary font-semibold hover:underline ml-1">
+              Create Free Account
             </Link>
           </CardFooter>
         </Card>
