@@ -2,13 +2,15 @@ name: Trigger auto deployment for wizang-eyes
 
 # When this action will be executed
 on:
-  # Automatically trigger it when detected changes in repo
   push:
     branches: 
       [ main ]
     paths:
-    - '**'
-    - '.github/workflows/wizang-eyes-AutoDeployTrigger-42222656-d6e4-4df8-9b63-19400937f307.yml'
+      - 'api/**'
+      - 'terazap_eyes/**'
+      - 'Dockerfile'
+      - 'api/requirements.txt'
+      - '.github/workflows/wizang-eyes-AutoDeployTrigger-42222656-d6e4-4df8-9b63-19400937f307.yml'
 
   # Allow manual trigger 
   workflow_dispatch:      
@@ -45,5 +47,3 @@ jobs:
           imageToBuild: wizangregistry.azurecr.io/wizang-eyes:${{ github.sha }}
           _buildArgumentsKey_: |
             _buildArgumentsValues_
-
-
