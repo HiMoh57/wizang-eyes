@@ -7,7 +7,13 @@ env/
 # Environment & Secrets
 .env
 .env.local
+.env*.local
 *.pem
+
+# Next.js build output
+.next/
+website/.next/
+website/node_modules/
 
 # Python bytecode & cache
 __pycache__/
