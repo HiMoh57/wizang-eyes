@@ -49,13 +49,15 @@ export interface ButtonProps
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant = "default", size = "default", asChild = false, ...props }, ref) => {
+  ({ className, variant = "default", size = "default", asChild = false, style, ...props }, ref) => {
     if (asChild) {
+      const cleanStyle = typeof style === "function" ? undefined : style;
       return (
         <Slot
           className={cn(buttonVariants({ variant, size, className }))}
+          style={cleanStyle}
           ref={ref}
-          {...props}
+          {...(props as any)}
         />
       )
     }
@@ -63,6 +65,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       <ButtonPrimitive
         data-slot="button"
         className={cn(buttonVariants({ variant, size, className }))}
+        style={style}
         ref={ref}
         {...props}
       />
