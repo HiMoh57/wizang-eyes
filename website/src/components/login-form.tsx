@@ -1,0 +1,155 @@
+"use client"
+
+import { useState } from "react"
+import { useRouter } from "next/navigation"
+import { createClient } from "@/lib/supabase/client"
+import { cn } from "@/lib/utils"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
+import {
+  Field,
+  FieldDescription,
+  FieldGroup,
+  FieldLabel,
+  FieldSeparator,
+} from "@/components/ui/field"
+import { Input } from "@/components/ui/input"
+import { Loader2 } from "lucide-react"
+
+export function LoginForm({
+  className,
+  ...props
+}: React.ComponentProps<"div">) {
+  const [email, setEmail] = useState("")
+  const [password, setPassword] = useState("")
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  
+  const router = useRouter()
+  const supabase = createClient()
+
+  const handleEmailLogin = async (e: React.FormEvent) => {
+    e.preventDefault()
+    setLoading(true)
+    setError(null)
+
+    const { error } = await supabase.auth.signInWithPassword({
+      email,
+      password,
+    })
+
+    if (error) {
+      setError(error.message)
+      setLoading(false)
+      return
+    }
+
+    router.push("/dashboard")
+    router.refresh()
+  }
+
+  const handleGithubLogin = async () => {
+    await supabase.auth.signInWithOAuth({
+      provider: "github",
+      options: {
+        redirectTo: `${window.location.origin}/auth/callback`,
+      },
+    })
+  }
+
+  return (
+    <div className={cn("flex flex-col gap-6", className)} {...props}>
+      <Card className="overflow-hidden p-0 border-border/50">
+        <CardContent className="grid p-0 md:grid-cols-2">
+          <form className="p-6 md:p-10 flex flex-col justify-center" onSubmit={handleEmailLogin}>
+            <FieldGroup>
+              <div className="flex flex-col gap-1.5 mb-2">
+                <h1 className="text-2xl font-bold tracking-tight">Welcome back</h1>
+                <p className="text-balance text-sm text-muted-foreground">
+                  Login to your Wizang EYES account
+                </p>
+              </div>
+              
+              {error && (
+                <div className="p-3 text-sm text-destructive bg-destructive/10 border border-destructive/20 rounded-md">
+                  {error}
+                </div>
+              )}
+
+              <Field>
+                <FieldLabel htmlFor="email">Email</FieldLabel>
+                <Input
+                  id="email"
+                  type="email"
+                  placeholder="name@example.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
+                />
+              </Field>
+              <Field>
+                <div className="flex items-center w-full justify-between">
+                  <FieldLabel htmlFor="password">Password</FieldLabel>
+                  <a
+                    href="#"
+                    className="text-xs text-muted-foreground underline-offset-2 hover:underline"
+                  >
+                    Forgot password?
+                  </a>
+                </div>
+                <Input 
+                  id="password" 
+                  type="password" 
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  required 
+                />
+              </Field>
+              <Field className="pt-2">
+                <Button type="submit" disabled={loading} className="w-full">
+                  {loading ? <Loader2 className="h-4 w-4 animate-spin mr-2" /> : null}
+                  {loading ? "Signing in..." : "Sign In"}
+                </Button>
+              </Field>
+              
+              <FieldSeparator className="text-muted-foreground text-xs my-4">
+                Or continue with
+              </FieldSeparator>
+              
+              <Field>
+                <Button variant="outline" type="button" className="w-full" onClick={handleGithubLogin}>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="mr-2 h-4 w-4">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  GitHub
+                </Button>
+              </Field>
+              
+              <FieldDescription className="text-center mt-2">
+                Don&apos;t have an account? <a href="/signup" className="text-primary hover:underline font-medium">Sign up</a>
+              </FieldDescription>
+            </FieldGroup>
+          </form>
+          <div className="relative hidden bg-muted md:flex flex-col items-center justify-center p-10 bg-gradient-to-br from-primary/5 to-primary/10 border-l border-border/50">
+            <div className="max-w-[280px] space-y-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground font-mono font-bold">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-eye"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <h2 className="text-2xl font-bold tracking-tight">The perception engine for AI.</h2>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                Transform any webpage into a structured, coordinate-grounded representation instantly. Give your AI agents the power to see.
+              </p>
+            </div>
+          </div>
+        </CardContent>
+      </Card>
+      <FieldDescription className="px-6 text-center text-xs">
+        By clicking continue, you agree to our <a href="#" className="hover:underline">Terms of Service</a>{" "}
+        and <a href="#" className="hover:underline">Privacy Policy</a>.
+      </FieldDescription>
+    </div>
+  )
+}
