@@ -310,9 +310,21 @@ Respond strictly with valid JSON.
         await page.keyboard.press("Backspace");
         await page.keyboard.type(parsed.text);
       } else if (parsed.action === "select") {
-        await page.mouse.click(parsed.x, parsed.y);
-        await page.keyboard.press("ArrowDown");
-        await page.keyboard.press("Enter");
+        await page.evaluate(({ x, y, value }) => {
+          const el = document.elementFromPoint(x, y);
+          if (el) {
+            const selectEl = el.tagName.toLowerCase() === 'select' ? el : el.closest('select');
+            if (selectEl) {
+              for (const opt of selectEl.options) {
+                if (opt.value === value || opt.text.trim() === value || opt.text.toLowerCase().includes(value.toLowerCase())) {
+                  selectEl.value = opt.value;
+                  selectEl.dispatchEvent(new Event('change', { bubbles: true }));
+                  break;
+                }
+              }
+            }
+          }
+        }, { x: parsed.x, y: parsed.y, value: parsed.value });
       }
       await page.waitForTimeout(1000);
     } catch (err) {

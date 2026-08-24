@@ -1,0 +1,284 @@
+[
+  {
+    "t": "link",
+    "tx": "Books to Scrape",
+    "x": 15,
+    "y": 53
+  },
+  {
+    "t": "link",
+    "tx": "Home",
+    "x": 60,
+    "y": 169
+  },
+  {
+    "t": "link",
+    "tx": "Books",
+    "x": 65,
+    "y": 235
+  },
+  {
+    "t": "link",
+    "tx": "Travel",
+    "x": 90,
+    "y": 277
+  },
+  {
+    "t": "link",
+    "tx": "Mystery",
+    "x": 90,
+    "y": 297
+  },
+  {
+    "t": "link",
+    "tx": "Historical Fiction",
+    "x": 90,
+    "y": 317
+  },
+  {
+    "t": "link",
+    "tx": "Sequential Art",
+    "x": 90,
+    "y": 337
+  },
+  {
+    "t": "link",
+    "tx": "Classics",
+    "x": 90,
+    "y": 357
+  },
+  {
+    "t": "link",
+    "tx": "Philosophy",
+    "x": 90,
+    "y": 377
+  },
+  {
+    "t": "link",
+    "tx": "Romance",
+    "x": 90,
+    "y": 397
+  },
+  {
+    "t": "link",
+    "tx": "Womens Fiction",
+    "x": 90,
+    "y": 417
+  },
+  {
+    "t": "link",
+    "tx": "Fiction",
+    "x": 90,
+    "y": 437
+  },
+  {
+    "t": "link",
+    "tx": "Childrens",
+    "x": 90,
+    "y": 457
+  },
+  {
+    "t": "link",
+    "tx": "Religion",
+    "x": 90,
+    "y": 477
+  },
+  {
+    "t": "link",
+    "tx": "Nonfiction",
+    "x": 90,
+    "y": 497
+  },
+  {
+    "t": "link",
+    "tx": "Music",
+    "x": 90,
+    "y": 517
+  },
+  {
+    "t": "link",
+    "tx": "Default",
+    "x": 90,
+    "y": 537
+  },
+  {
+    "t": "link",
+    "tx": "Science Fiction",
+    "x": 90,
+    "y": 557
+  },
+  {
+    "t": "link",
+    "tx": "Sports and Games",
+    "x": 90,
+    "y": 577
+  },
+  {
+    "t": "link",
+    "tx": "Add a comment",
+    "x": 90,
+    "y": 597
+  },
+  {
+    "t": "link",
+    "tx": "Fantasy",
+    "x": 90,
+    "y": 617
+  },
+  {
+    "t": "link",
+    "tx": "New Adult",
+    "x": 90,
+    "y": 637
+  },
+  {
+    "t": "link",
+    "tx": "Young Adult",
+    "x": 90,
+    "y": 657
+  },
+  {
+    "t": "link",
+    "tx": "Science",
+    "x": 90,
+    "y": 677
+  },
+  {
+    "t": "link",
+    "tx": "Poetry",
+    "x": 90,
+    "y": 697
+  },
+  {
+    "t": "link",
+    "tx": "Paranormal",
+    "x": 90,
+    "y": 717
+  },
+  {
+    "t": "link",
+    "tx": "Art",
+    "x": 90,
+    "y": 737
+  },
+  {
+    "t": "link",
+    "tx": "Psychology",
+    "x": 90,
+    "y": 757
+  },
+  {
+    "t": "link",
+    "tx": "Autobiography",
+    "x": 90,
+    "y": 777
+  },
+  {
+    "t": "link",
+    "tx": "Parenting",
+    "x": 90,
+    "y": 797
+  },
+  {
+    "t": "heading",
+    "tx": "All products",
+    "x": 350,
+    "y": 215
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 365,
+    "y": 417
+  },
+  {
+    "t": "heading",
+    "tx": "A Light in the ...",
+    "x": 365,
+    "y": 622
+  },
+  {
+    "t": "link",
+    "tx": "A Light in the ...",
+    "x": 414,
+    "y": 624
+  },
+  {
+    "t": "button",
+    "tx": "Add to basket",
+    "x": 365,
+    "y": 753
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 590,
+    "y": 417
+  },
+  {
+    "t": "heading",
+    "tx": "Tipping the Velvet",
+    "x": 590,
+    "y": 622
+  },
+  {
+    "t": "link",
+    "tx": "Tipping the Velvet",
+    "x": 632,
+    "y": 624
+  },
+  {
+    "t": "button",
+    "tx": "Add to basket",
+    "x": 590,
+    "y": 753
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 815,
+    "y": 417
+  },
+  {
+    "t": "heading",
+    "tx": "Soumission",
+    "x": 815,
+    "y": 622
+  },
+  {
+    "t": "link",
+    "tx": "Soumission",
+    "x": 876,
+    "y": 624
+  },
+  {
+    "t": "button",
+    "tx": "Add to basket",
+    "x": 815,
+    "y": 753
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 1040,
+    "y": 417
+  },
+  {
+    "t": "heading",
+    "tx": "Sharp Objects",
+    "x": 1040,
+    "y": 622
+  },
+  {
+    "t": "link",
+    "tx": "Sharp Objects",
+    "x": 1093,
+    "y": 624
+  },
+  {
+    "t": "button",
+    "tx": "Add to basket",
+    "x": 1040,
+    "y": 753
+  }
+]

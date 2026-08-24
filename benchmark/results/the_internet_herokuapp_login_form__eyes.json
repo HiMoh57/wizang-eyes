@@ -1,0 +1,32 @@
+[
+  {
+    "t": "heading",
+    "tx": "Login Page",
+    "x": 155,
+    "y": 39
+  },
+  {
+    "t": "input",
+    "tx": "username",
+    "x": 155,
+    "y": 234
+  },
+  {
+    "t": "input",
+    "tx": "password",
+    "x": 155,
+    "y": 297
+  },
+  {
+    "t": "button",
+    "tx": "Login",
+    "x": 155,
+    "y": 344
+  },
+  {
+    "t": "link",
+    "tx": "Elemental Selenium",
+    "x": 613,
+    "y": 478
+  }
+]

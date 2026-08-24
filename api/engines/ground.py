@@ -24,6 +24,8 @@ def ground_intent(elements: list[dict], intent: str) -> GroundResult:
     action = "click"
     if any(verb in intent_lower for verb in ["type", "enter", "write", "search"]):
         action = "type"
+    elif any(verb in intent_lower for verb in ["select", "choose", "pick", "dropdown"]):
+        action = "select"
     elif any(verb in intent_lower for verb in ["check", "toggle"]):
         action = "click" 
     elif any(verb in intent_lower for verb in ["press", "hit"]):
@@ -31,7 +33,7 @@ def ground_intent(elements: list[dict], intent: str) -> GroundResult:
         
     # Extract noun phrase
     target_text = intent_lower
-    for verb in ["click on ", "click ", "press ", "select ", "choose ", "type in ", "type ", "enter ", "write in ", "write ", "search for ", "search ", "check ", "toggle "]:
+    for verb in ["click on ", "click ", "press ", "select ", "choose ", "pick ", "type in ", "type ", "enter ", "write in ", "write ", "search for ", "search ", "check ", "toggle "]:
         if target_text.startswith(verb):
             target_text = target_text[len(verb):].strip()
             break
@@ -40,7 +42,7 @@ def ground_intent(elements: list[dict], intent: str) -> GroundResult:
     for filler in ["the ", "a ", "an "]:
         if target_text.startswith(filler):
             target_text = target_text[len(filler):].strip()
-    for filler in [" button", " link", " field", " input", " checkbox", " tab"]:
+    for filler in [" button", " link", " field", " input", " checkbox", " tab", " dropdown", " option"]:
         if target_text.endswith(filler):
             target_text = target_text[:-len(filler)].strip()
             
@@ -76,6 +78,8 @@ def ground_intent(elements: list[dict], intent: str) -> GroundResult:
         if score > 0:
             if action == "type" and el_type in ["input", "textarea", "searchbox"]:
                 score += 0.05
+            elif action == "select" and el_type in ["dropdown", "select"]:
+                score += 0.10
             elif action == "click" and el_type in ["button", "link", "tab", "checkbox"]:
                 score += 0.05
                 

@@ -1,0 +1,716 @@
+[
+  {
+    "t": "link",
+    "tx": "Skip to content",
+    "x": 0,
+    "y": 0
+  },
+  {
+    "t": "heading",
+    "tx": "Navigation Menu",
+    "x": 0,
+    "y": 16
+  },
+  {
+    "t": "link",
+    "tx": "Homepage",
+    "x": 32,
+    "y": 20
+  },
+  {
+    "t": "button",
+    "tx": "Platform",
+    "x": 80,
+    "y": 16
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 112,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 112,
+    "y": 201
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 112,
+    "y": 269
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 410,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 410,
+    "y": 201
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 410,
+    "y": 269
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 410,
+    "y": 337
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 410,
+    "y": 405
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 650,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 650,
+    "y": 201
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 650,
+    "y": 269
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 966,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 966,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 966,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 966,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 966,
+    "y": 309
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 112,
+    "y": 502
+  },
+  {
+    "t": "button",
+    "tx": "Solutions",
+    "x": 186,
+    "y": 16
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 218,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 218,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 218,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 218,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 458,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 458,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 458,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 458,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 458,
+    "y": 310
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 698,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 698,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 698,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 698,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 698,
+    "y": 310
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 218,
+    "y": 382
+  },
+  {
+    "t": "button",
+    "tx": "Resources",
+    "x": 297,
+    "y": 16
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 329,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 329,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 329,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 329,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 329,
+    "y": 310
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 569,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 569,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 569,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 569,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 569,
+    "y": 309
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 809,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 809,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 809,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 809,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 809,
+    "y": 309
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 329,
+    "y": 382
+  },
+  {
+    "t": "button",
+    "tx": "Open Source",
+    "x": 417,
+    "y": 16
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 449,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 711,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 711,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 711,
+    "y": 221
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 711,
+    "y": 265
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 711,
+    "y": 309
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 954,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 954,
+    "y": 177
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 954,
+    "y": 221
+  },
+  {
+    "t": "button",
+    "tx": "Enterprise",
+    "x": 557,
+    "y": 16
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 589,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 863,
+    "y": 133
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 863,
+    "y": 201
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 863,
+    "y": 269
+  },
+  {
+    "t": "link",
+    "tx": "Pricing",
+    "x": 675,
+    "y": 16
+  },
+  {
+    "t": "button",
+    "tx": "Search or jump to, type / to search",
+    "x": 1001,
+    "y": 20
+  },
+  {
+    "t": "link",
+    "tx": "Sign in",
+    "x": 1051,
+    "y": 20
+  },
+  {
+    "t": "link",
+    "tx": "Sign up",
+    "x": 1131,
+    "y": 20
+  },
+  {
+    "t": "button",
+    "tx": "[Button]",
+    "x": 1216,
+    "y": 20
+  },
+  {
+    "t": "link",
+    "tx": "Explore",
+    "x": 150,
+    "y": 72
+  },
+  {
+    "t": "link",
+    "tx": "Topics",
+    "x": 221,
+    "y": 72
+  },
+  {
+    "t": "link",
+    "tx": "Trending",
+    "x": 285,
+    "y": 72
+  },
+  {
+    "t": "link",
+    "tx": "Collections",
+    "x": 364,
+    "y": 72
+  },
+  {
+    "t": "link",
+    "tx": "Events",
+    "x": 456,
+    "y": 72
+  },
+  {
+    "t": "link",
+    "tx": "GitHub Sponsors",
+    "x": 523,
+    "y": 72
+  },
+  {
+    "t": "heading",
+    "tx": "Trending",
+    "x": 150,
+    "y": 167
+  },
+  {
+    "t": "link",
+    "tx": "Repositories",
+    "x": 167,
+    "y": 337
+  },
+  {
+    "t": "link",
+    "tx": "Developers",
+    "x": 278,
+    "y": 337
+  },
+  {
+    "t": "button",
+    "tx": "Spoken Language: Any",
+    "x": 626,
+    "y": 343
+  },
+  {
+    "t": "button",
+    "tx": "Language: Any",
+    "x": 815,
+    "y": 343
+  },
+  {
+    "t": "button",
+    "tx": "Date range: Today",
+    "x": 954,
+    "y": 343
+  },
+  {
+    "t": "link",
+    "tx": "Star",
+    "x": 1038,
+    "y": 402
+  },
+  {
+    "t": "heading",
+    "tx": "openai / codex",
+    "x": 167,
+    "y": 402
+  },
+  {
+    "t": "link",
+    "tx": "openai / codex",
+    "x": 167,
+    "y": 403
+  },
+  {
+    "t": "link",
+    "tx": "116,354",
+    "x": 226,
+    "y": 462
+  },
+  {
+    "t": "link",
+    "tx": "17,738",
+    "x": 308,
+    "y": 462
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 426,
+    "y": 460
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 449,
+    "y": 460
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 472,
+    "y": 460
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 496,
+    "y": 460
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 519,
+    "y": 460
+  },
+  {
+    "t": "link",
+    "tx": "Star",
+    "x": 1038,
+    "y": 516
+  },
+  {
+    "t": "heading",
+    "tx": "freestylefly / awesome-gpt-image-2",
+    "x": 167,
+    "y": 516
+  },
+  {
+    "t": "link",
+    "tx": "freestylefly / awesome-gpt-image-2",
+    "x": 167,
+    "y": 517
+  },
+  {
+    "t": "link",
+    "tx": "14,297",
+    "x": 258,
+    "y": 597
+  },
+  {
+    "t": "link",
+    "tx": "1,537",
+    "x": 333,
+    "y": 597
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 445,
+    "y": 595
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 468,
+    "y": 595
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 491,
+    "y": 595
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 515,
+    "y": 595
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 538,
+    "y": 595
+  },
+  {
+    "t": "link",
+    "tx": "Sponsor",
+    "x": 944,
+    "y": 651
+  },
+  {
+    "t": "link",
+    "tx": "Star",
+    "x": 1038,
+    "y": 651
+  },
+  {
+    "t": "heading",
+    "tx": "mattpocock / skills",
+    "x": 167,
+    "y": 651
+  },
+  {
+    "t": "link",
+    "tx": "mattpocock / skills",
+    "x": 167,
+    "y": 652
+  },
+  {
+    "t": "link",
+    "tx": "234,502",
+    "x": 228,
+    "y": 711
+  },
+  {
+    "t": "link",
+    "tx": "20,001",
+    "x": 310,
+    "y": 711
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 429,
+    "y": 709
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 452,
+    "y": 709
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 475,
+    "y": 709
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 499,
+    "y": 709
+  },
+  {
+    "t": "link",
+    "tx": "Star",
+    "x": 1038,
+    "y": 765
+  },
+  {
+    "t": "heading",
+    "tx": "basecamp / omarchy",
+    "x": 167,
+    "y": 765
+  },
+  {
+    "t": "link",
+    "tx": "basecamp / omarchy",
+    "x": 167,
+    "y": 766
+  }
+]

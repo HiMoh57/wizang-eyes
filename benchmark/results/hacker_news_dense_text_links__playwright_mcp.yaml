@@ -1,0 +1,890 @@
+- table:
+  - rowgroup:
+    - row "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+      - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+        - table:
+          - rowgroup:
+            - row "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+              - cell:
+                - link:
+                  - /url: https://news.ycombinator.com
+                  - img
+              - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit":
+                - link "Hacker News":
+                  - /url: news
+                - link "new":
+                  - /url: newest
+                - text: "|"
+                - link "past":
+                  - /url: front
+                - text: "|"
+                - link "comments":
+                  - /url: newcomments
+                - text: "|"
+                - link "ask":
+                  - /url: ask
+                - text: "|"
+                - link "show":
+                  - /url: show
+                - text: "|"
+                - link "jobs":
+                  - /url: jobs
+                - text: "|"
+                - link "submit":
+                  - /url: submit
+              - cell "login":
+                - link "login":
+                  - /url: login?goto=news
+    - row
+    - row:
+      - cell:
+        - table:
+          - rowgroup:
+            - row "1. upvote Everything I own, owned (schlarp.com)":
+              - cell "1."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49413320&how=up&goto=news
+              - cell "Everything I own, owned (schlarp.com)":
+                - link "Everything I own, owned":
+                  - /url: https://schlarp.com/posts/everything-i-own-owned/
+                - text: (
+                - link "schlarp.com":
+                  - /url: from?site=schlarp.com
+                - text: )
+            - row "802 points by schlarpc 9 hours ago | hide | 239 comments":
+              - cell
+              - cell "802 points by schlarpc 9 hours ago | hide | 239 comments":
+                - text: 802 points by
+                - link "schlarpc":
+                  - /url: user?id=schlarpc
+                - link "9 hours ago":
+                  - /url: item?id=49413320
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49413320&goto=news
+                - text: "|"
+                - link "239 comments":
+                  - /url: item?id=49413320
+            - row
+            - row "2. upvote We are not going anywhere (gist.github.com)":
+              - cell "2."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49416366&how=up&goto=news
+              - cell "We are not going anywhere (gist.github.com)":
+                - link "We are not going anywhere":
+                  - /url: https://gist.github.com/omeid/a9d6d1e3c25cb3aa577931e60e006f54
+                - text: (
+                - link "gist.github.com":
+                  - /url: from?site=gist.github.com
+                - text: )
+            - row "31 points by omeid2 54 minutes ago | hide | 5 comments":
+              - cell
+              - cell "31 points by omeid2 54 minutes ago | hide | 5 comments":
+                - text: 31 points by
+                - link "omeid2":
+                  - /url: user?id=omeid2
+                - link "54 minutes ago":
+                  - /url: item?id=49416366
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49416366&goto=news
+                - text: "|"
+                - link "5 comments":
+                  - /url: item?id=49416366
+            - row
+            - row "3. upvote FDA clears blood test to aid evaluation for Alzheimer's disease (washu.edu)":
+              - cell "3."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415893&how=up&goto=news
+              - cell "FDA clears blood test to aid evaluation for Alzheimer's disease (washu.edu)":
+                - link "FDA clears blood test to aid evaluation for Alzheimer's disease":
+                  - /url: https://medicine.washu.edu/news/fda-clears-blood-test-to-aid-evaluation-for-alzheimers-disease/
+                - text: (
+                - link "washu.edu":
+                  - /url: from?site=washu.edu
+                - text: )
+            - row "27 points by dabinat 2 hours ago | hide | 4 comments":
+              - cell
+              - cell "27 points by dabinat 2 hours ago | hide | 4 comments":
+                - text: 27 points by
+                - link "dabinat":
+                  - /url: user?id=dabinat
+                - link "2 hours ago":
+                  - /url: item?id=49415893
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415893&goto=news
+                - text: "|"
+                - link "4 comments":
+                  - /url: item?id=49415893
+            - row
+            - row "4. upvote Anthropic Claude and API service outages (claude.com)":
+              - cell "4."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415907&how=up&goto=news
+              - cell "Anthropic Claude and API service outages (claude.com)":
+                - link "Anthropic Claude and API service outages":
+                  - /url: https://status.claude.com/uptime
+                - text: (
+                - link "claude.com":
+                  - /url: from?site=claude.com
+                - text: )
+            - row "41 points by vikrantrathore 1 hour ago | hide | 34 comments":
+              - cell
+              - cell "41 points by vikrantrathore 1 hour ago | hide | 34 comments":
+                - text: 41 points by
+                - link "vikrantrathore":
+                  - /url: user?id=vikrantrathore
+                - link "1 hour ago":
+                  - /url: item?id=49415907
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415907&goto=news
+                - text: "|"
+                - link "34 comments":
+                  - /url: item?id=49415907
+            - row
+            - row "5. upvote I were 17, I'd learn how to build LLMs from scratch (twitter.com/paulg)":
+              - cell "5."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49412396&how=up&goto=news
+              - cell "I were 17, I'd learn how to build LLMs from scratch (twitter.com/paulg)":
+                - link "I were 17, I'd learn how to build LLMs from scratch":
+                  - /url: https://twitter.com/paulg/status/2091544343589060625
+                - text: (
+                - link "twitter.com/paulg":
+                  - /url: from?site=twitter.com/paulg
+                - text: )
+            - row "63 points by bilsbie 2 hours ago | hide | 119 comments":
+              - cell
+              - cell "63 points by bilsbie 2 hours ago | hide | 119 comments":
+                - text: 63 points by
+                - link "bilsbie":
+                  - /url: user?id=bilsbie
+                - link "2 hours ago":
+                  - /url: item?id=49412396
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49412396&goto=news
+                - text: "|"
+                - link "119 comments":
+                  - /url: item?id=49412396
+            - row
+            - row "6. upvote Anthropic's best AI model struggles to attract users as cheaper tools thrive (ft.com)":
+              - cell "6."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49411102&how=up&goto=news
+              - cell "Anthropic's best AI model struggles to attract users as cheaper tools thrive (ft.com)":
+                - link "Anthropic's best AI model struggles to attract users as cheaper tools thrive":
+                  - /url: https://www.ft.com/content/5ee49718-c258-4f01-aa32-7e5b76ae5245
+                - text: (
+                - link "ft.com":
+                  - /url: from?site=ft.com
+                - text: )
+            - row "476 points by naves 14 hours ago | hide | 420 comments":
+              - cell
+              - cell "476 points by naves 14 hours ago | hide | 420 comments":
+                - text: 476 points by
+                - link "naves":
+                  - /url: user?id=naves
+                - link "14 hours ago":
+                  - /url: item?id=49411102
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49411102&goto=news
+                - text: "|"
+                - link "420 comments":
+                  - /url: item?id=49411102
+            - row
+            - 'row "7. upvote The Work Number: credit score but for your employment history – by Equifax (theworknumber.com)"':
+              - cell "7."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49416200&how=up&goto=news
+              - 'cell "The Work Number: credit score but for your employment history – by Equifax (theworknumber.com)"':
+                - 'link "The Work Number: credit score but for your employment history – by Equifax"':
+                  - /url: https://employees.theworknumber.com
+                - text: (
+                - link "theworknumber.com":
+                  - /url: from?site=theworknumber.com
+                - text: )
+            - row "19 points by firefoxd 1 hour ago | hide | 17 comments":
+              - cell
+              - cell "19 points by firefoxd 1 hour ago | hide | 17 comments":
+                - text: 19 points by
+                - link "firefoxd":
+                  - /url: user?id=firefoxd
+                - link "1 hour ago":
+                  - /url: item?id=49416200
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49416200&goto=news
+                - text: "|"
+                - link "17 comments":
+                  - /url: item?id=49416200
+            - row
+            - row "8. upvote Your Open Source Model Could Have a Hidden Time-Release Backdoor (morgin.ai)":
+              - cell "8."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415854&how=up&goto=news
+              - cell "Your Open Source Model Could Have a Hidden Time-Release Backdoor (morgin.ai)":
+                - link "Your Open Source Model Could Have a Hidden Time-Release Backdoor":
+                  - /url: https://morgin.ai/articles/your-open-source-model-could-have-a-hidden-time-release-backdoor.html
+                - text: (
+                - link "morgin.ai":
+                  - /url: from?site=morgin.ai
+                - text: )
+            - row "40 points by llmbababoom 2 hours ago | hide | 39 comments":
+              - cell
+              - cell "40 points by llmbababoom 2 hours ago | hide | 39 comments":
+                - text: 40 points by
+                - link "llmbababoom":
+                  - /url: user?id=llmbababoom
+                - link "2 hours ago":
+                  - /url: item?id=49415854
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415854&goto=news
+                - text: "|"
+                - link "39 comments":
+                  - /url: item?id=49415854
+            - row
+            - row "9. upvote How I find problems to solve as a staff engineer (lalitm.com)":
+              - cell "9."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49411643&how=up&goto=news
+              - cell "How I find problems to solve as a staff engineer (lalitm.com)":
+                - link "How I find problems to solve as a staff engineer":
+                  - /url: https://lalitm.com/post/find-problems-staff-engineer/
+                - text: (
+                - link "lalitm.com":
+                  - /url: from?site=lalitm.com
+                - text: )
+            - row "396 points by vanpra 13 hours ago | hide | 127 comments":
+              - cell
+              - cell "396 points by vanpra 13 hours ago | hide | 127 comments":
+                - text: 396 points by
+                - link "vanpra":
+                  - /url: user?id=vanpra
+                - link "13 hours ago":
+                  - /url: item?id=49411643
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49411643&goto=news
+                - text: "|"
+                - link "127 comments":
+                  - /url: item?id=49411643
+            - row
+            - row "10. upvote OCR It – pull text out of un-copyable documents for your LLM (github.com/thiagotigaz)":
+              - cell "10."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415852&how=up&goto=news
+              - cell "OCR It – pull text out of un-copyable documents for your LLM (github.com/thiagotigaz)":
+                - link "OCR It – pull text out of un-copyable documents for your LLM":
+                  - /url: https://github.com/thiagotigaz/ocr-it
+                - text: (
+                - link "github.com/thiagotigaz":
+                  - /url: from?site=github.com/thiagotigaz
+                - text: )
+            - row "16 points by thiagolima 2 hours ago | hide | 5 comments":
+              - cell
+              - cell "16 points by thiagolima 2 hours ago | hide | 5 comments":
+                - text: 16 points by
+                - link "thiagolima":
+                  - /url: user?id=thiagolima
+                - link "2 hours ago":
+                  - /url: item?id=49415852
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415852&goto=news
+                - text: "|"
+                - link "5 comments":
+                  - /url: item?id=49415852
+            - row
+            - row "11. upvote New EU-wide product repair rules come into force (rte.ie)":
+              - cell "11."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415621&how=up&goto=news
+              - cell "New EU-wide product repair rules come into force (rte.ie)":
+                - link "New EU-wide product repair rules come into force":
+                  - /url: https://www.rte.ie/news/business/2026/0824/1588931-repair-rules/
+                - text: (
+                - link "rte.ie":
+                  - /url: from?site=rte.ie
+                - text: )
+            - row "77 points by austinallegro 2 hours ago | hide | 21 comments":
+              - cell
+              - cell "77 points by austinallegro 2 hours ago | hide | 21 comments":
+                - text: 77 points by
+                - link "austinallegro":
+                  - /url: user?id=austinallegro
+                - link "2 hours ago":
+                  - /url: item?id=49415621
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415621&goto=news
+                - text: "|"
+                - link "21 comments":
+                  - /url: item?id=49415621
+            - row
+            - row "12. upvote I built a low-latency AI companion that plays Skyrim with me (pantel.is)":
+              - cell "12."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49413561&how=up&goto=news
+              - cell "I built a low-latency AI companion that plays Skyrim with me (pantel.is)":
+                - link "I built a low-latency AI companion that plays Skyrim with me":
+                  - /url: https://pantel.is/projects/ai-gaming-companion/
+                - text: (
+                - link "pantel.is":
+                  - /url: from?site=pantel.is
+                - text: )
+            - row "128 points by pantelisk 9 hours ago | hide | 24 comments":
+              - cell
+              - cell "128 points by pantelisk 9 hours ago | hide | 24 comments":
+                - text: 128 points by
+                - link "pantelisk":
+                  - /url: user?id=pantelisk
+                - link "9 hours ago":
+                  - /url: item?id=49413561
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49413561&goto=news
+                - text: "|"
+                - link "24 comments":
+                  - /url: item?id=49413561
+            - row
+            - row "13. upvote Executable Is a SQLite Database (fzakaria.com)":
+              - cell "13."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415271&how=up&goto=news
+              - cell "Executable Is a SQLite Database (fzakaria.com)":
+                - link "Executable Is a SQLite Database":
+                  - /url: https://fzakaria.com/2026/08/23/your-executable-is-a-sqlite-database
+                - text: (
+                - link "fzakaria.com":
+                  - /url: from?site=fzakaria.com
+                - text: )
+            - row "19 points by setheron 3 hours ago | hide | 1 comment":
+              - cell
+              - cell "19 points by setheron 3 hours ago | hide | 1 comment":
+                - text: 19 points by
+                - link "setheron":
+                  - /url: user?id=setheron
+                - link "3 hours ago":
+                  - /url: item?id=49415271
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415271&goto=news
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=49415271
+            - row
+            - row "14. upvote Google Workspace thinks my domain is an email provider (2025) (elis.cc)":
+              - cell "14."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49411717&how=up&goto=news
+              - cell "Google Workspace thinks my domain is an email provider (2025) (elis.cc)":
+                - link "Google Workspace thinks my domain is an email provider (2025)":
+                  - /url: https://blog.elis.cc/articles/google-workspace-thinks-my-domain-is-an-email-provider/
+                - text: (
+                - link "elis.cc":
+                  - /url: from?site=elis.cc
+                - text: )
+            - row "287 points by el1s7 13 hours ago | hide | 88 comments":
+              - cell
+              - cell "287 points by el1s7 13 hours ago | hide | 88 comments":
+                - text: 287 points by
+                - link "el1s7":
+                  - /url: user?id=el1s7
+                - link "13 hours ago":
+                  - /url: item?id=49411717
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49411717&goto=news
+                - text: "|"
+                - link "88 comments":
+                  - /url: item?id=49411717
+            - row
+            - row "15. upvote My agent.md to improve LLM-assisted code quality (fabiensanglard.net)":
+              - cell "15."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49410932&how=up&goto=news
+              - cell "My agent.md to improve LLM-assisted code quality (fabiensanglard.net)":
+                - link "My agent.md to improve LLM-assisted code quality":
+                  - /url: https://fabiensanglard.net/agent.md/index.html
+                - text: (
+                - link "fabiensanglard.net":
+                  - /url: from?site=fabiensanglard.net
+                - text: )
+            - row "298 points by ibobev 14 hours ago | hide | 130 comments":
+              - cell
+              - cell "298 points by ibobev 14 hours ago | hide | 130 comments":
+                - text: 298 points by
+                - link "ibobev":
+                  - /url: user?id=ibobev
+                - link "14 hours ago":
+                  - /url: item?id=49410932
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49410932&goto=news
+                - text: "|"
+                - link "130 comments":
+                  - /url: item?id=49410932
+            - row
+            - row "16. upvote Andreessen Horowitz is investing billions into a bleak future (modelrepublic.org)":
+              - cell "16."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49416055&how=up&goto=news
+              - cell "Andreessen Horowitz is investing billions into a bleak future (modelrepublic.org)":
+                - link "Andreessen Horowitz is investing billions into a bleak future":
+                  - /url: https://www.modelrepublic.org/articles/a16z-portfolio
+                - text: (
+                - link "modelrepublic.org":
+                  - /url: from?site=modelrepublic.org
+                - text: )
+            - row "62 points by reasonableklout 1 hour ago | hide | 11 comments":
+              - cell
+              - cell "62 points by reasonableklout 1 hour ago | hide | 11 comments":
+                - text: 62 points by
+                - link "reasonableklout":
+                  - /url: user?id=reasonableklout
+                - link "1 hour ago":
+                  - /url: item?id=49416055
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49416055&goto=news
+                - text: "|"
+                - link "11 comments":
+                  - /url: item?id=49416055
+            - row
+            - row "17. upvote What Is a Harness? (earendil.com)":
+              - cell "17."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49409092&how=up&goto=news
+              - cell "What Is a Harness? (earendil.com)":
+                - link "What Is a Harness?":
+                  - /url: https://earendil.com/posts/what-is-a-harness/
+                - text: (
+                - link "earendil.com":
+                  - /url: from?site=earendil.com
+                - text: )
+            - row "432 points by tosh 18 hours ago | hide | 151 comments":
+              - cell
+              - cell "432 points by tosh 18 hours ago | hide | 151 comments":
+                - text: 432 points by
+                - link "tosh":
+                  - /url: user?id=tosh
+                - link "18 hours ago":
+                  - /url: item?id=49409092
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49409092&goto=news
+                - text: "|"
+                - link "151 comments":
+                  - /url: item?id=49409092
+            - row
+            - row "18. upvote How Complex Systems Fail (1998) (complexsystems.fail)":
+              - cell "18."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49409473&how=up&goto=news
+              - cell "How Complex Systems Fail (1998) (complexsystems.fail)":
+                - link "How Complex Systems Fail (1998)":
+                  - /url: https://how.complexsystems.fail/
+                - text: (
+                - link "complexsystems.fail":
+                  - /url: from?site=complexsystems.fail
+                - text: )
+            - row "305 points by shortcrct 17 hours ago | hide | 72 comments":
+              - cell
+              - cell "305 points by shortcrct 17 hours ago | hide | 72 comments":
+                - text: 305 points by
+                - link "shortcrct":
+                  - /url: user?id=shortcrct
+                - link "17 hours ago":
+                  - /url: item?id=49409473
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49409473&goto=news
+                - text: "|"
+                - link "72 comments":
+                  - /url: item?id=49409473
+            - row
+            - row "19. upvote Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel (hanselman.com)":
+              - cell "19."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49414338&how=up&goto=news
+              - cell "Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel (hanselman.com)":
+                - link "Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel":
+                  - /url: https://www.hanselman.com/blog/migrating-a-synology-nas-to-a-unifi-unas-pro-8-with-robocopy-smb-multichannel-and-surprising-performance-traps
+                - text: (
+                - link "hanselman.com":
+                  - /url: from?site=hanselman.com
+                - text: )
+            - row "51 points by soheilpro 6 hours ago | hide | 41 comments":
+              - cell
+              - cell "51 points by soheilpro 6 hours ago | hide | 41 comments":
+                - text: 51 points by
+                - link "soheilpro":
+                  - /url: user?id=soheilpro
+                - link "6 hours ago":
+                  - /url: item?id=49414338
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49414338&goto=news
+                - text: "|"
+                - link "41 comments":
+                  - /url: item?id=49414338
+            - row
+            - row "20. upvote AI Chip Architectures (jepeake.com)":
+              - cell "20."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49405657&how=up&goto=news
+              - cell "AI Chip Architectures (jepeake.com)":
+                - link "AI Chip Architectures":
+                  - /url: https://www.jepeake.com/ai-chip-architectures
+                - text: (
+                - link "jepeake.com":
+                  - /url: from?site=jepeake.com
+                - text: )
+            - row "69 points by Finbarr 10 hours ago | hide | 27 comments":
+              - cell
+              - cell "69 points by Finbarr 10 hours ago | hide | 27 comments":
+                - text: 69 points by
+                - link "Finbarr":
+                  - /url: user?id=Finbarr
+                - link "10 hours ago":
+                  - /url: item?id=49405657
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49405657&goto=news
+                - text: "|"
+                - link "27 comments":
+                  - /url: item?id=49405657
+            - row
+            - row "21. upvote Over 5,200 Ebola cases recorded in Congo (who.int)":
+              - cell "21."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49416097&how=up&goto=news
+              - cell "Over 5,200 Ebola cases recorded in Congo (who.int)":
+                - link "Over 5,200 Ebola cases recorded in Congo":
+                  - /url: https://www.afro.who.int/countries/democratic-republic-of-congo/news/over-5200-cases-recorded-democratic-republic-congocrosses100-days-ebola-outbreak-declaration
+                - text: (
+                - link "who.int":
+                  - /url: from?site=who.int
+                - text: )
+            - row "22 points by simonebrunozzi 1 hour ago | hide | 6 comments":
+              - cell
+              - cell "22 points by simonebrunozzi 1 hour ago | hide | 6 comments":
+                - text: 22 points by
+                - link "simonebrunozzi":
+                  - /url: user?id=simonebrunozzi
+                - link "1 hour ago":
+                  - /url: item?id=49416097
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49416097&goto=news
+                - text: "|"
+                - link "6 comments":
+                  - /url: item?id=49416097
+            - row
+            - row "22. upvote Malware infects Android-based automotive head unit firmware (securelist.com)":
+              - cell "22."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49408550&how=up&goto=news
+              - cell "Malware infects Android-based automotive head unit firmware (securelist.com)":
+                - link "Malware infects Android-based automotive head unit firmware":
+                  - /url: https://securelist.com/android-head-unit-malware/121106/
+                - text: (
+                - link "securelist.com":
+                  - /url: from?site=securelist.com
+                - text: )
+            - row "235 points by campuscodi 19 hours ago | hide | 122 comments":
+              - cell
+              - cell "235 points by campuscodi 19 hours ago | hide | 122 comments":
+                - text: 235 points by
+                - link "campuscodi":
+                  - /url: user?id=campuscodi
+                - link "19 hours ago":
+                  - /url: item?id=49408550
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49408550&goto=news
+                - text: "|"
+                - link "122 comments":
+                  - /url: item?id=49408550
+            - row
+            - 'row "23. upvote LLM Tool Failures: Only 3 Root Causes – Value, Condition, Intent (github.com/jang-woo-annasoft)"':
+              - cell "23."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415695&how=up&goto=news
+              - 'cell "LLM Tool Failures: Only 3 Root Causes – Value, Condition, Intent (github.com/jang-woo-annasoft)"':
+                - 'link "LLM Tool Failures: Only 3 Root Causes – Value, Condition, Intent"':
+                  - /url: https://github.com/Jang-woo-AnnaSoft/execution-state-preflight/blob/main/who-fills-in-the-form.md
+                - text: (
+                - link "github.com/jang-woo-annasoft":
+                  - /url: from?site=github.com/jang-woo-annasoft
+                - text: )
+            - row "5 points by offaxis 2 hours ago | hide | 1 comment":
+              - cell
+              - cell "5 points by offaxis 2 hours ago | hide | 1 comment":
+                - text: 5 points by
+                - link "offaxis":
+                  - /url: user?id=offaxis
+                - link "2 hours ago":
+                  - /url: item?id=49415695
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415695&goto=news
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=49415695
+            - row
+            - row "24. upvote Fable and the end of the free lunch (dbreunig.com)":
+              - cell "24."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49411468&how=up&goto=news
+              - cell "Fable and the end of the free lunch (dbreunig.com)":
+                - link "Fable and the end of the free lunch":
+                  - /url: https://www.dbreunig.com/2026/08/23/fable-the-end-of-moore-s-law.html
+                - text: (
+                - link "dbreunig.com":
+                  - /url: from?site=dbreunig.com
+                - text: )
+            - row "149 points by dbreunig 13 hours ago | hide | 129 comments":
+              - cell
+              - cell "149 points by dbreunig 13 hours ago | hide | 129 comments":
+                - text: 149 points by
+                - link "dbreunig":
+                  - /url: user?id=dbreunig
+                - link "13 hours ago":
+                  - /url: item?id=49411468
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49411468&goto=news
+                - text: "|"
+                - link "129 comments":
+                  - /url: item?id=49411468
+            - row
+            - row "25. upvote My favorite nonfiction books about cults, scams, and schemes (bookdna.com)":
+              - cell "25."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49408858&how=up&goto=news
+              - cell "My favorite nonfiction books about cults, scams, and schemes (bookdna.com)":
+                - link "My favorite nonfiction books about cults, scams, and schemes":
+                  - /url: https://bookdna.com/best-books/nonfiction-about-cults-scams-and-schemes
+                - text: (
+                - link "bookdna.com":
+                  - /url: from?site=bookdna.com
+                - text: )
+            - row "226 points by bwb 18 hours ago | hide | 84 comments":
+              - cell
+              - cell "226 points by bwb 18 hours ago | hide | 84 comments":
+                - text: 226 points by
+                - link "bwb":
+                  - /url: user?id=bwb
+                - link "18 hours ago":
+                  - /url: item?id=49408858
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49408858&goto=news
+                - text: "|"
+                - link "84 comments":
+                  - /url: item?id=49408858
+            - row
+            - row "26. upvote Explain it to me like I'm ten (timharford.com)":
+              - cell "26."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49411020&how=up&goto=news
+              - cell "Explain it to me like I'm ten (timharford.com)":
+                - link "Explain it to me like I'm ten":
+                  - /url: https://timharford.com/2026/08/explain-it-to-me-like-im-ten/
+                - text: (
+                - link "timharford.com":
+                  - /url: from?site=timharford.com
+                - text: )
+            - row "129 points by bookofjoe 14 hours ago | hide | 48 comments":
+              - cell
+              - cell "129 points by bookofjoe 14 hours ago | hide | 48 comments":
+                - text: 129 points by
+                - link "bookofjoe":
+                  - /url: user?id=bookofjoe
+                - link "14 hours ago":
+                  - /url: item?id=49411020
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49411020&goto=news
+                - text: "|"
+                - link "48 comments":
+                  - /url: item?id=49411020
+            - row
+            - 'row "27. upvote Why Sal Khan''t: On Learning by Making but Teaching by Telling (punyamishra.com)"':
+              - cell "27."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49409862&how=up&goto=news
+              - 'cell "Why Sal Khan''t: On Learning by Making but Teaching by Telling (punyamishra.com)"':
+                - 'link "Why Sal Khan''t: On Learning by Making but Teaching by Telling"':
+                  - /url: https://punyamishra.com/2026/04/16/why-sal-khant-on-learning-by-making-but-teaching-by-telling/
+                - text: (
+                - link "punyamishra.com":
+                  - /url: from?site=punyamishra.com
+                - text: )
+            - row "175 points by the-mitr 16 hours ago | hide | 104 comments":
+              - cell
+              - cell "175 points by the-mitr 16 hours ago | hide | 104 comments":
+                - text: 175 points by
+                - link "the-mitr":
+                  - /url: user?id=the-mitr
+                - link "16 hours ago":
+                  - /url: item?id=49409862
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49409862&goto=news
+                - text: "|"
+                - link "104 comments":
+                  - /url: item?id=49409862
+            - row
+            - row "28. upvote Implementation of GPT-2 in pure CMake (github.com/alpindale)":
+              - cell "28."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49412909&how=up&goto=news
+              - cell "Implementation of GPT-2 in pure CMake (github.com/alpindale)":
+                - link "Implementation of GPT-2 in pure CMake":
+                  - /url: https://github.com/AlpinDale/gpt2.cmake
+                - text: (
+                - link "github.com/alpindale":
+                  - /url: from?site=github.com/alpindale
+                - text: )
+            - row "77 points by porridgeraisin 10 hours ago | hide | 15 comments":
+              - cell
+              - cell "77 points by porridgeraisin 10 hours ago | hide | 15 comments":
+                - text: 77 points by
+                - link "porridgeraisin":
+                  - /url: user?id=porridgeraisin
+                - link "10 hours ago":
+                  - /url: item?id=49412909
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49412909&goto=news
+                - text: "|"
+                - link "15 comments":
+                  - /url: item?id=49412909
+            - row
+            - row "29. upvote Elevated Errors for Multiple Models (claude.com)":
+              - cell "29."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49415405&how=up&goto=news
+              - cell "Elevated Errors for Multiple Models (claude.com)":
+                - link "Elevated Errors for Multiple Models":
+                  - /url: https://status.claude.com/incidents/vgz5psbjmt1h
+                - text: (
+                - link "claude.com":
+                  - /url: from?site=claude.com
+                - text: )
+            - row "23 points by rob 3 hours ago | hide | 7 comments":
+              - cell
+              - cell "23 points by rob 3 hours ago | hide | 7 comments":
+                - text: 23 points by
+                - link "rob":
+                  - /url: user?id=rob
+                - link "3 hours ago":
+                  - /url: item?id=49415405
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49415405&goto=news
+                - text: "|"
+                - link "7 comments":
+                  - /url: item?id=49415405
+            - row
+            - row "30. upvote A website for debloated open source alternatives (debloat.dev)":
+              - cell "30."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=49410362&how=up&goto=news
+              - cell "A website for debloated open source alternatives (debloat.dev)":
+                - link "A website for debloated open source alternatives":
+                  - /url: https://debloat.dev/
+                - text: (
+                - link "debloat.dev":
+                  - /url: from?site=debloat.dev
+                - text: )
+            - row "323 points by ryanvogel 15 hours ago | hide | 104 comments":
+              - cell
+              - cell "323 points by ryanvogel 15 hours ago | hide | 104 comments":
+                - text: 323 points by
+                - link "ryanvogel":
+                  - /url: user?id=ryanvogel
+                - link "15 hours ago":
+                  - /url: item?id=49410362
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=49410362&goto=news
+                - text: "|"
+                - link "104 comments":
+                  - /url: item?id=49410362
+            - row
+            - row
+            - row "More":
+              - cell
+              - cell "More":
+                - link "More":
+                  - /url: "?p=2"
+    - row "Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact Search:":
+      - cell "Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact Search:":
+        - img
+        - table:
+          - rowgroup:
+            - row:
+              - cell
+        - link "Guidelines":
+          - /url: newsguidelines.html
+        - text: "|"
+        - link "FAQ":
+          - /url: newsfaq.html
+        - text: "|"
+        - link "Lists":
+          - /url: lists
+        - text: "|"
+        - link "API":
+          - /url: https://github.com/HackerNews/API
+        - text: "|"
+        - link "Security":
+          - /url: security.html
+        - text: "|"
+        - link "Legal":
+          - /url: https://www.ycombinator.com/legal/
+        - text: "|"
+        - link "Apply to YC":
+          - /url: https://www.ycombinator.com/apply/
+        - text: "|"
+        - link "Contact":
+          - /url: mailto:hn@ycombinator.com
+        - text: "Search:"
+        - textbox

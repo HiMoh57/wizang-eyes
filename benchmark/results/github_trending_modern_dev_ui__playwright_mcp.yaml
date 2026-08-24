@@ -1,0 +1,713 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - heading "Navigation Menu" [level=2]
+  - link "Homepage":
+    - /url: /
+  - navigation "Global":
+    - list:
+      - listitem:
+        - button "Platform"
+      - listitem:
+        - button "Solutions"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - button "Open Source"
+      - listitem:
+        - button "Enterprise"
+      - listitem:
+        - link "Pricing":
+          - /url: https://github.com/pricing
+  - button "Search or jump to, type / to search"
+  - link "Sign in":
+    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Ftrending
+  - link "Sign up":
+    - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2Ftrending&source=header
+  - button "Appearance settings"
+- main:
+  - navigation "Explore navigation":
+    - link "Explore":
+      - /url: /explore
+    - link "Topics":
+      - /url: /topics
+    - link "Trending":
+      - /url: /trending
+    - link "Collections":
+      - /url: /collections
+    - link "Events":
+      - /url: /events
+    - link "GitHub Sponsors":
+      - /url: /sponsors/explore
+  - heading "Trending" [level=1]
+  - paragraph: See what the GitHub community is most excited about today.
+  - navigation "Trending":
+    - link "Repositories":
+      - /url: /trending
+    - link "Developers":
+      - /url: /trending/developers
+  - group:
+    - 'button "Spoken Language: Any"'
+  - group:
+    - 'button "Language: Any"'
+  - group:
+    - 'button "Date range: Today"'
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fopenai%2Fcodex
+      - text: Star
+    - heading "openai / codex" [level=2]:
+      - link "openai / codex":
+        - /url: /openai/codex
+    - paragraph: Lightweight coding agent that runs in your terminal
+    - text: Rust
+    - link "star 116,354":
+      - /url: /openai/codex/stargazers
+      - img "star"
+      - text: 116,354
+    - link "fork 17,738":
+      - /url: /openai/codex/forks
+      - img "fork"
+      - text: 17,738
+    - text: Built by
+    - link "@jif-oai":
+      - /url: /jif-oai
+      - img "@jif-oai"
+    - link "@bolinfest":
+      - /url: /bolinfest
+      - img "@bolinfest"
+    - link "@aibrahim-oai":
+      - /url: /aibrahim-oai
+      - img "@aibrahim-oai"
+    - link "@etraut-openai":
+      - /url: /etraut-openai
+      - img "@etraut-openai"
+    - link "@pakrym-oai":
+      - /url: /pakrym-oai
+      - img "@pakrym-oai"
+    - text: 2,715 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Ffreestylefly%2Fawesome-gpt-image-2
+      - text: Star
+    - heading "freestylefly / awesome-gpt-image-2" [level=2]:
+      - link "freestylefly / awesome-gpt-image-2":
+        - /url: /freestylefly/awesome-gpt-image-2
+    - paragraph: Prompt as Code | GPT-Image2 工业级提示词引擎与模板库，530+ 个案例逆向工程，20+ 套工业级模板，并提炼出Skills，持续更新中
+    - text: JavaScript
+    - link "star 14,297":
+      - /url: /freestylefly/awesome-gpt-image-2/stargazers
+      - img "star"
+      - text: 14,297
+    - link "fork 1,537":
+      - /url: /freestylefly/awesome-gpt-image-2/forks
+      - img "fork"
+      - text: 1,537
+    - text: Built by
+    - link "@freestylefly":
+      - /url: /freestylefly
+      - img "@freestylefly"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@ImgBotApp":
+      - /url: /ImgBotApp
+      - img "@ImgBotApp"
+    - link "@LengShangbai":
+      - /url: /LengShangbai
+      - img "@LengShangbai"
+    - link "@sscodeai":
+      - /url: /sscodeai
+      - img "@sscodeai"
+    - text: 401 stars today
+  - article:
+    - link "Sponsor @mattpocock":
+      - /url: /sponsors/mattpocock
+      - text: Sponsor
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fmattpocock%2Fskills
+      - text: Star
+    - heading "mattpocock / skills" [level=2]:
+      - link "mattpocock / skills":
+        - /url: /mattpocock/skills
+    - paragraph: Skills for Real Engineers. Straight from my .agents directory.
+    - text: Shell
+    - link "star 234,502":
+      - /url: /mattpocock/skills/stargazers
+      - img "star"
+      - text: 234,502
+    - link "fork 20,001":
+      - /url: /mattpocock/skills/forks
+      - img "fork"
+      - text: 20,001
+    - text: Built by
+    - link "@mattpocock":
+      - /url: /mattpocock
+      - img "@mattpocock"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@github-actions":
+      - /url: /apps/github-actions
+      - img "@github-actions"
+    - link "@gabimoncha":
+      - /url: /gabimoncha
+      - img "@gabimoncha"
+    - text: 2,447 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fbasecamp%2Fomarchy
+      - text: Star
+    - heading "basecamp / omarchy" [level=2]:
+      - link "basecamp / omarchy":
+        - /url: /basecamp/omarchy
+    - paragraph: Beautiful, Modern & Opinionated Linux
+    - text: Shell
+    - link "star 29,517":
+      - /url: /basecamp/omarchy/stargazers
+      - img "star"
+      - text: 29,517
+    - link "fork 2,982":
+      - /url: /basecamp/omarchy/forks
+      - img "fork"
+      - text: 2,982
+    - text: Built by
+    - link "@dhh":
+      - /url: /dhh
+      - img "@dhh"
+    - link "@ryanrhughes":
+      - /url: /ryanrhughes
+      - img "@ryanrhughes"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@tahayvr":
+      - /url: /tahayvr
+      - img "@tahayvr"
+    - link "@pomartel":
+      - /url: /pomartel
+      - img "@pomartel"
+    - text: 750 stars today
+  - article:
+    - link "Sponsor @AprilNEA":
+      - /url: /sponsors/AprilNEA
+      - text: Sponsor
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2FAprilNEA%2FOpenLogi
+      - text: Star
+    - heading "AprilNEA / OpenLogi" [level=2]:
+      - link "AprilNEA / OpenLogi":
+        - /url: /AprilNEA/OpenLogi
+    - paragraph: ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.
+    - text: Rust
+    - link "star 15,303":
+      - /url: /AprilNEA/OpenLogi/stargazers
+      - img "star"
+      - text: 15,303
+    - link "fork 412":
+      - /url: /AprilNEA/OpenLogi/forks
+      - img "fork"
+      - text: "412"
+    - text: Built by
+    - link "@AprilNEA":
+      - /url: /AprilNEA
+      - img "@AprilNEA"
+    - link "@davidbudnick":
+      - /url: /davidbudnick
+      - img "@davidbudnick"
+    - link "@aprilnea":
+      - /url: /apps/aprilnea
+      - img "@aprilnea"
+    - link "@cserby":
+      - /url: /cserby
+      - img "@cserby"
+    - link "@github-actions":
+      - /url: /apps/github-actions
+      - img "@github-actions"
+    - text: 1,009 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fblock%2Fbuzz
+      - text: Star
+    - heading "block / buzz" [level=2]:
+      - link "block / buzz":
+        - /url: /block/buzz
+    - paragraph: A hive mind communication platform
+    - text: Rust
+    - link "star 30,297":
+      - /url: /block/buzz/stargazers
+      - img "star"
+      - text: 30,297
+    - link "fork 3,842":
+      - /url: /block/buzz/forks
+      - img "fork"
+      - text: 3,842
+    - text: Built by
+    - link "@wesbillman":
+      - /url: /wesbillman
+      - img "@wesbillman"
+    - link "@wpfleger96":
+      - /url: /wpfleger96
+      - img "@wpfleger96"
+    - link "@tlongwell-block":
+      - /url: /tlongwell-block
+      - img "@tlongwell-block"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@klopez4212":
+      - /url: /klopez4212
+      - img "@klopez4212"
+    - text: 410 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fapache%2Fmaka
+      - text: Star
+    - heading "apache / maka" [level=2]:
+      - link "apache / maka":
+        - /url: /apache/maka
+    - paragraph: Apache Maka (Incubating) is a local-first AI agent workspace. Model messages, tool calls, tool results, permission decisions, and termination events are recorded as an append-only log.
+    - text: TypeScript
+    - link "star 2,489":
+      - /url: /apache/maka/stargazers
+      - img "star"
+      - text: 2,489
+    - link "fork 278":
+      - /url: /apache/maka/forks
+      - img "fork"
+      - text: "278"
+    - text: Built by
+    - link "@jackwener":
+      - /url: /jackwener
+      - img "@jackwener"
+    - link "@Astro-Han":
+      - /url: /Astro-Han
+      - img "@Astro-Han"
+    - link "@likun666661":
+      - /url: /likun666661
+      - img "@likun666661"
+    - link "@M4n5ter":
+      - /url: /M4n5ter
+      - img "@M4n5ter"
+    - link "@hqhq1025":
+      - /url: /hqhq1025
+      - img "@hqhq1025"
+    - text: 51 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2FAlishahryar1%2Ffree-claude-code
+      - text: Star
+    - heading "Alishahryar1 / free-claude-code" [level=2]:
+      - link "Alishahryar1 / free-claude-code":
+        - /url: /Alishahryar1/free-claude-code
+    - paragraph: Use Claude Code, Codex, Pi, and OpenCode for free (1.3B+ free tokens) from your terminal, app, IDE, or phone like OpenClaw (voice supported + ToS friendly)
+    - text: Python
+    - link "star 48,284":
+      - /url: /Alishahryar1/free-claude-code/stargazers
+      - img "star"
+      - text: 48,284
+    - link "fork 7,913":
+      - /url: /Alishahryar1/free-claude-code/forks
+      - img "fork"
+      - text: 7,913
+    - text: Built by
+    - link "@Alishahryar1":
+      - /url: /Alishahryar1
+      - img "@Alishahryar1"
+    - link "@cursoragent":
+      - /url: /cursoragent
+      - img "@cursoragent"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@rishiskhare":
+      - /url: /rishiskhare
+      - img "@rishiskhare"
+    - text: 1,081 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Ftinyhumansai%2Fopenhuman
+      - text: Star
+    - heading "tinyhumansai / openhuman" [level=2]:
+      - link "tinyhumansai / openhuman":
+        - /url: /tinyhumansai/openhuman
+    - paragraph: Your Personal AI super intelligence. A brain that builds a local-first memory of your life, a fantastic orchestrator of agent fleets and workflows, and a deep researcher.
+    - text: Rust
+    - link "star 36,945":
+      - /url: /tinyhumansai/openhuman/stargazers
+      - img "star"
+      - text: 36,945
+    - link "fork 3,676":
+      - /url: /tinyhumansai/openhuman/forks
+      - img "fork"
+      - text: 3,676
+    - text: Built by
+    - link "@senamakel":
+      - /url: /senamakel
+      - img "@senamakel"
+    - link "@medullabot":
+      - /url: /medullabot
+      - img "@medullabot"
+    - link "@graycyrus":
+      - /url: /graycyrus
+      - img "@graycyrus"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@M3gA-Mind":
+      - /url: /M3gA-Mind
+      - img "@M3gA-Mind"
+    - text: 39 stars today
+  - article:
+    - link "Sponsor @affaan-m":
+      - /url: /sponsors/affaan-m
+      - text: Sponsor
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Faffaan-m%2FECC
+      - text: Star
+    - heading "affaan-m / ECC" [level=2]:
+      - link "affaan-m / ECC":
+        - /url: /affaan-m/ECC
+    - paragraph: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+    - text: JavaScript
+    - link "star 242,710":
+      - /url: /affaan-m/ECC/stargazers
+      - img "star"
+      - text: 242,710
+    - link "fork 36,736":
+      - /url: /affaan-m/ECC/forks
+      - img "fork"
+      - text: 36,736
+    - text: Built by
+    - link "@affaan-m":
+      - /url: /affaan-m
+      - img "@affaan-m"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@haelyra":
+      - /url: /haelyra
+      - img "@haelyra"
+    - link "@pangerlkr":
+      - /url: /pangerlkr
+      - img "@pangerlkr"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - text: 427 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fruvnet%2Fruflo
+      - text: Star
+    - heading "ruvnet / ruflo" [level=2]:
+      - link "ruvnet / ruflo":
+        - /url: /ruvnet/ruflo
+    - paragraph: 🌊 The original agent meta-harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
+    - text: TypeScript
+    - link "star 69,193":
+      - /url: /ruvnet/ruflo/stargazers
+      - img "star"
+      - text: 69,193
+    - link "fork 8,282":
+      - /url: /ruvnet/ruflo/forks
+      - img "fork"
+      - text: 8,282
+    - text: Built by
+    - link "@ruvnet":
+      - /url: /ruvnet
+      - img "@ruvnet"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@proffesor-for-testing":
+      - /url: /proffesor-for-testing
+      - img "@proffesor-for-testing"
+    - link "@dajiaohuang":
+      - /url: /dajiaohuang
+      - img "@dajiaohuang"
+    - link "@alexx-ftw":
+      - /url: /alexx-ftw
+      - img "@alexx-ftw"
+    - text: 131 stars today
+  - article:
+    - link "Sponsor @VoltAgent":
+      - /url: /sponsors/VoltAgent
+      - text: Sponsor
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2FVoltAgent%2Fawesome-agent-skills
+      - text: Star
+    - heading "VoltAgent / awesome-agent-skills" [level=2]:
+      - link "VoltAgent / awesome-agent-skills":
+        - /url: /VoltAgent/awesome-agent-skills
+    - paragraph: A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
+    - link "star 31,510":
+      - /url: /VoltAgent/awesome-agent-skills/stargazers
+      - img "star"
+      - text: 31,510
+    - link "fork 3,371":
+      - /url: /VoltAgent/awesome-agent-skills/forks
+      - img "fork"
+      - text: 3,371
+    - text: Built by
+    - link "@necatiozmen":
+      - /url: /necatiozmen
+      - img "@necatiozmen"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@Shasikhan":
+      - /url: /Shasikhan
+      - img "@Shasikhan"
+    - link "@noelo":
+      - /url: /noelo
+      - img "@noelo"
+    - link "@kriptoburak":
+      - /url: /kriptoburak
+      - img "@kriptoburak"
+    - text: 156 stars today
+  - article:
+    - link "Sponsor @virgiliojr94":
+      - /url: /sponsors/virgiliojr94
+      - text: Sponsor
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fvirgiliojr94%2Fbook-to-skill
+      - text: Star
+    - heading "virgiliojr94 / book-to-skill" [level=2]:
+      - link "virgiliojr94 / book-to-skill":
+        - /url: /virgiliojr94/book-to-skill
+    - paragraph: Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
+    - text: Python
+    - link "star 24,951":
+      - /url: /virgiliojr94/book-to-skill/stargazers
+      - img "star"
+      - text: 24,951
+    - link "fork 2,600":
+      - /url: /virgiliojr94/book-to-skill/forks
+      - img "fork"
+      - text: 2,600
+    - text: Built by
+    - link "@virgiliojr94":
+      - /url: /virgiliojr94
+      - img "@virgiliojr94"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@dex0shubham":
+      - /url: /dex0shubham
+      - img "@dex0shubham"
+    - link "@Copilot":
+      - /url: /apps/github-copilot-cli
+      - img "@Copilot"
+    - link "@Hotragn":
+      - /url: /Hotragn
+      - img "@Hotragn"
+    - text: 417 stars today
+  - article:
+    - link "Sponsor @dani-garcia":
+      - /url: /sponsors/dani-garcia
+      - text: Sponsor
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fdani-garcia%2Fvaultwarden
+      - text: Star
+    - heading "dani-garcia / vaultwarden" [level=2]:
+      - link "dani-garcia / vaultwarden":
+        - /url: /dani-garcia/vaultwarden
+    - paragraph: Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
+    - text: Rust
+    - link "star 66,009":
+      - /url: /dani-garcia/vaultwarden/stargazers
+      - img "star"
+      - text: 66,009
+    - link "fork 3,130":
+      - /url: /dani-garcia/vaultwarden/forks
+      - img "fork"
+      - text: 3,130
+    - text: Built by
+    - link "@dani-garcia":
+      - /url: /dani-garcia
+      - img "@dani-garcia"
+    - link "@BlackDex":
+      - /url: /BlackDex
+      - img "@BlackDex"
+    - link "@jjlin":
+      - /url: /jjlin
+      - img "@jjlin"
+    - link "@mprasil":
+      - /url: /mprasil
+      - img "@mprasil"
+    - link "@stefan0xC":
+      - /url: /stefan0xC
+      - img "@stefan0xC"
+    - text: 78 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fanthropics%2Fclaude-plugins-community
+      - text: Star
+    - heading "anthropics / claude-plugins-community" [level=2]:
+      - link "anthropics / claude-plugins-community":
+        - /url: /anthropics/claude-plugins-community
+    - paragraph: Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.
+    - text: Python
+    - link "star 1,127":
+      - /url: /anthropics/claude-plugins-community/stargazers
+      - img "star"
+      - text: 1,127
+    - link "fork 138":
+      - /url: /anthropics/claude-plugins-community/forks
+      - img "fork"
+      - text: "138"
+    - text: Built by
+    - link "@github-actions":
+      - /url: /apps/github-actions
+      - img "@github-actions"
+    - link "@bryan-anthropic":
+      - /url: /bryan-anthropic
+      - img "@bryan-anthropic"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@tobinsouth":
+      - /url: /tobinsouth
+      - img "@tobinsouth"
+    - link "@ThariqS":
+      - /url: /ThariqS
+      - img "@ThariqS"
+    - text: 225 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2Fripienaar%2Ffree-for-dev
+      - text: Star
+    - heading "ripienaar / free-for-dev" [level=2]:
+      - link "ripienaar / free-for-dev":
+        - /url: /ripienaar/free-for-dev
+    - paragraph: A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
+    - text: HTML
+    - link "star 134,717":
+      - /url: /ripienaar/free-for-dev/stargazers
+      - img "star"
+      - text: 134,717
+    - link "fork 14,088":
+      - /url: /ripienaar/free-for-dev/forks
+      - img "fork"
+      - text: 14,088
+    - text: Built by
+    - link "@ripienaar":
+      - /url: /ripienaar
+      - img "@ripienaar"
+    - link "@FatGrizzly":
+      - /url: /FatGrizzly
+      - img "@FatGrizzly"
+    - link "@Skxxtz":
+      - /url: /Skxxtz
+      - img "@Skxxtz"
+    - link "@thispsj":
+      - /url: /thispsj
+      - img "@thispsj"
+    - link "@TraderStf":
+      - /url: /TraderStf
+      - img "@TraderStf"
+    - text: 615 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2FComfy-Org%2FComfyUI
+      - text: Star
+    - heading "Comfy-Org / ComfyUI" [level=2]:
+      - link "Comfy-Org / ComfyUI":
+        - /url: /Comfy-Org/ComfyUI
+    - paragraph: The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.
+    - text: Python
+    - link "star 129,621":
+      - /url: /Comfy-Org/ComfyUI/stargazers
+      - img "star"
+      - text: 129,621
+    - link "fork 15,273":
+      - /url: /Comfy-Org/ComfyUI/forks
+      - img "fork"
+      - text: 15,273
+    - text: Built by
+    - link "@comfyanonymous":
+      - /url: /comfyanonymous
+      - img "@comfyanonymous"
+    - link "@bigcat88":
+      - /url: /bigcat88
+      - img "@bigcat88"
+    - link "@pythongosssss":
+      - /url: /pythongosssss
+      - img "@pythongosssss"
+    - link "@comfyui-wiki":
+      - /url: /comfyui-wiki
+      - img "@comfyui-wiki"
+    - link "@rattus128":
+      - /url: /rattus128
+      - img "@rattus128"
+    - text: 201 stars today
+  - article:
+    - link "You must be signed in to star a repository":
+      - /url: /login?return_to=%2FNousResearch%2Fhermes-agent
+      - text: Star
+    - heading "NousResearch / hermes-agent" [level=2]:
+      - link "NousResearch / hermes-agent":
+        - /url: /NousResearch/hermes-agent
+    - paragraph: The agent that grows with you
+    - text: Python
+    - link "star 235,297":
+      - /url: /NousResearch/hermes-agent/stargazers
+      - img "star"
+      - text: 235,297
+    - link "fork 47,419":
+      - /url: /NousResearch/hermes-agent/forks
+      - img "fork"
+      - text: 47,419
+    - text: Built by
+    - link "@teknium1":
+      - /url: /teknium1
+      - img "@teknium1"
+    - link "@OutThisLife":
+      - /url: /OutThisLife
+      - img "@OutThisLife"
+    - link "@kshitijk4poor":
+      - /url: /kshitijk4poor
+      - img "@kshitijk4poor"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@benbarclay":
+      - /url: /benbarclay
+      - img "@benbarclay"
+    - text: 454 stars today
+- contentinfo:
+  - heading "Footer" [level=2]
+  - link "GitHub Homepage":
+    - /url: https://github.com
+  - text: © 2026 GitHub, Inc.
+  - navigation "Footer":
+    - heading "Footer navigation" [level=3]
+    - list "Footer navigation":
+      - listitem:
+        - link "Terms":
+          - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+      - listitem:
+        - link "Privacy":
+          - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+      - listitem:
+        - link "Security":
+          - /url: https://github.com/security
+      - listitem:
+        - link "Status":
+          - /url: https://www.githubstatus.com/
+      - listitem:
+        - link "Community":
+          - /url: https://github.community/
+      - listitem:
+        - link "Docs":
+          - /url: https://docs.github.com/
+      - listitem:
+        - link "Contact":
+          - /url: https://support.github.com?tags=dotcom-footer
+      - listitem:
+        - button "Manage cookies"
+      - listitem:
+        - button "Do not share my personal information"

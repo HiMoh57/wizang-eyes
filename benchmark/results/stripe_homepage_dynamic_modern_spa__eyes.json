@@ -1,0 +1,104 @@
+[
+  {
+    "t": "link",
+    "tx": "Stripe homepage",
+    "x": 34,
+    "y": 26
+  },
+  {
+    "t": "button",
+    "tx": "Products",
+    "x": 122,
+    "y": 18
+  },
+  {
+    "t": "button",
+    "tx": "Solutions",
+    "x": 229,
+    "y": 18
+  },
+  {
+    "t": "button",
+    "tx": "Developers",
+    "x": 338,
+    "y": 18
+  },
+  {
+    "t": "button",
+    "tx": "Resources",
+    "x": 459,
+    "y": 18
+  },
+  {
+    "t": "link",
+    "tx": "Pricing",
+    "x": 575,
+    "y": 19
+  },
+  {
+    "t": "link",
+    "tx": "Sign in\nSign in",
+    "x": 1004,
+    "y": 18
+  },
+  {
+    "t": "link",
+    "tx": "Contact sales",
+    "x": 1099,
+    "y": 18
+  },
+  {
+    "t": "heading",
+    "tx": "Financial infrastructure to grow your revenue. Accept payments, offer financial ",
+    "x": 136,
+    "y": 224
+  },
+  {
+    "t": "link",
+    "tx": "Request an invite",
+    "x": 136,
+    "y": 485
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 85,
+    "y": 640
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 257,
+    "y": 640
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 429,
+    "y": 640
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 773,
+    "y": 640
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 945,
+    "y": 640
+  },
+  {
+    "t": "link",
+    "tx": "[Link]",
+    "x": 1117,
+    "y": 640
+  },
+  {
+    "t": "heading",
+    "tx": "Flexible solutions for every business model.",
+    "x": 33,
+    "y": 786
+  }
+]
