@@ -113,7 +113,9 @@ _EXTRACT_JS = """
     document.querySelectorAll(selectors).forEach(el => {
         const rect   = el.getBoundingClientRect();
         
-        let rawText = el.innerText?.trim()
+        // Priority: current input value > innerText > placeholder > aria-label > title/alt/name
+        let rawText = (el.value !== undefined && el.value !== '' ? el.value : '')
+                      || el.innerText?.trim()
                       || el.placeholder
                       || el.getAttribute('aria-label')
                       || el.title
@@ -128,7 +130,10 @@ _EXTRACT_JS = """
             text = `[${type.charAt(0).toUpperCase() + type.slice(1)}]`;
         }
         
-        const key    = `${text}-${Math.round(rect.x)}-${Math.round(rect.y)}`;
+        // Exact center coordinates for 100% reliable mouse clicks
+        const centerX = Math.round(rect.x + rect.width / 2);
+        const centerY = Math.round(rect.y + rect.height / 2);
+        const key     = `${text}-${centerX}-${centerY}`;
 
         if (
             rect.width  > 0 &&
@@ -143,8 +148,8 @@ _EXTRACT_JS = """
             interactive.push({
                 t:  type,
                 tx: text.slice(0, 80),
-                x:  Math.round(rect.x),
-                y:  Math.round(rect.y)
+                x:  centerX,
+                y:  centerY
             });
         }
     });

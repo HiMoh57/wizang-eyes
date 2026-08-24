@@ -18,7 +18,7 @@ if (!GEMINI_API_KEY) {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// EYES DOM Extractor Function
+// EYES DOM Extractor Function (With el.value & Center Coordinates)
 // ─────────────────────────────────────────────────────────────────────────────
 const EYES_EXTRACT_JS = `
 (() => {
@@ -64,7 +64,9 @@ const EYES_EXTRACT_JS = `
     document.querySelectorAll(selectors).forEach(el => {
         const rect = el.getBoundingClientRect();
         
-        let rawText = el.innerText?.trim()
+        // Priority: current input value > innerText > placeholder > aria-label > title/alt/name
+        let rawText = (el.value !== undefined && el.value !== '' ? el.value : '')
+                      || el.innerText?.trim()
                       || el.placeholder
                       || el.getAttribute('aria-label')
                       || el.title
@@ -79,7 +81,10 @@ const EYES_EXTRACT_JS = `
             text = '[' + type.charAt(0).toUpperCase() + type.slice(1) + ']';
         }
         
-        const key = text + '-' + Math.round(rect.x) + '-' + Math.round(rect.y);
+        // EXACT CENTER COORDINATES for 100% reliable mouse clicks
+        const centerX = Math.round(rect.x + rect.width / 2);
+        const centerY = Math.round(rect.y + rect.height / 2);
+        const key = text + '-' + centerX + '-' + centerY;
 
         if (
             rect.width  > 0 &&
@@ -94,8 +99,8 @@ const EYES_EXTRACT_JS = `
             interactive.push({
                 t:  type,
                 tx: text.slice(0, 80),
-                x:  Math.round(rect.x),
-                y:  Math.round(rect.y)
+                x:  centerX,
+                y:  centerY
             });
         }
     });
@@ -188,13 +193,13 @@ async function runPlaywrightAgent(task, browser) {
   let totalTokens = 0;
   let steps = 0;
   let success = false;
+  const history = [];
   const startTime = performance.now();
 
   const systemPrompt = `
 You are an autonomous web agent using Playwright accessibility snapshots.
 Goal: ${task.instruction}
 
-You will receive the page's accessibility snapshot.
 Choose ONE action from the following JSON formats:
 1. Click element by visible name or text:
 {"action": "click", "selector": "text=Login" or "button:has-text('Login')"}
@@ -211,10 +216,12 @@ Respond strictly with valid JSON.
   while (steps < 5) {
     steps++;
     const ariaSnapshot = (await page.locator("body").ariaSnapshot()) || "";
-    const userPrompt = `Current Step: ${steps}\nPage Snapshot:\n${ariaSnapshot}\nWhat is your next action?`;
+    const historyText = history.length > 0 ? `\nPrevious Actions Completed:\n${history.map((h, i) => `Step ${i + 1}: ${JSON.stringify(h)}`).join("\n")}\n` : "";
+    const userPrompt = `Current Step: ${steps}${historyText}\nPage Snapshot:\n${ariaSnapshot}\nWhat is your next action?`;
 
     const { parsed, tokens } = await callGemini(systemPrompt, userPrompt);
     totalTokens += tokens;
+    history.push(parsed);
 
     console.log(`    [PW Step ${steps}] Action: ${JSON.stringify(parsed)}`);
 
@@ -247,7 +254,7 @@ Respond strictly with valid JSON.
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Agent Loop B: Wizang EYES
+// Agent Loop B: Wizang EYES (With Center Coordinates & History)
 // ─────────────────────────────────────────────────────────────────────────────
 async function runEyesAgent(task, browser) {
   const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
@@ -257,19 +264,20 @@ async function runEyesAgent(task, browser) {
   let totalTokens = 0;
   let steps = 0;
   let success = false;
+  const history = [];
   const startTime = performance.now();
 
   const systemPrompt = `
 You are an autonomous web agent using Wizang EYES 2D coordinate maps.
 Goal: ${task.instruction}
 
-You will receive an array of interactive elements with exact {t, tx, x, y} coordinates.
+You will receive an array of interactive elements with exact {t, tx, x, y} center coordinates.
 Choose ONE action from the following JSON formats:
 1. Click element at coordinates:
 {"action": "click", "x": 155, "y": 344}
-2. Type text into an element:
+2. Type text into an input element:
 {"action": "type", "x": 155, "y": 234, "text": "tomsmith"}
-3. Select dropdown option by coordinates:
+3. Select dropdown option:
 {"action": "select", "x": 155, "y": 200, "value": "2"}
 4. Finish task:
 {"action": "finish", "result": "summary"}
@@ -280,10 +288,12 @@ Respond strictly with valid JSON.
   while (steps < 5) {
     steps++;
     const elements = (await page.evaluate(EYES_EXTRACT_JS)) || [];
-    const userPrompt = `Current Step: ${steps}\nInteractive Elements:\n${JSON.stringify(elements)}\nWhat is your next action?`;
+    const historyText = history.length > 0 ? `\nPrevious Actions Completed:\n${history.map((h, i) => `Step ${i + 1}: ${JSON.stringify(h)}`).join("\n")}\n` : "";
+    const userPrompt = `Current Step: ${steps}${historyText}\nInteractive Elements:\n${JSON.stringify(elements)}\nWhat is your next action?`;
 
     const { parsed, tokens } = await callGemini(systemPrompt, userPrompt);
     totalTokens += tokens;
+    history.push(parsed);
 
     console.log(`    [EYES Step ${steps}] Action: ${JSON.stringify(parsed)}`);
 
@@ -296,6 +306,8 @@ Respond strictly with valid JSON.
         await page.mouse.click(parsed.x, parsed.y);
       } else if (parsed.action === "type") {
         await page.mouse.click(parsed.x, parsed.y);
+        await page.keyboard.press("Control+A");
+        await page.keyboard.press("Backspace");
         await page.keyboard.type(parsed.text);
       } else if (parsed.action === "select") {
         await page.mouse.click(parsed.x, parsed.y);
@@ -325,7 +337,7 @@ async function runTaskBenchmark() {
   console.log("================================================================================");
   console.log("             BENCHMARK 2: END-TO-END AGENT TASK COMPLETION                      ");
   console.log("             Powered by Google Gemini 1.5 Flash (Free Tier)                     ");
-  console.log("================================================================================\n");
+  console.log("================================================================================");
 
   if (!GEMINI_API_KEY) {
     console.error("❌ ERROR: Please export your free GEMINI_API_KEY before running.");
@@ -364,7 +376,7 @@ async function runTaskBenchmark() {
       eyesSuccess: eyesResult.success ? "✅ PASS" : "❌ FAIL",
       pwTokens: pwResult.totalTokens,
       eyesTokens: eyesResult.totalTokens,
-      tokenSavings: `+${tokenSavings}`,
+      tokenSavings: `${tokenSavings.startsWith("-") ? "" : "+"}${tokenSavings}`,
       pwTime: `${pwResult.duration}ms`,
       eyesTime: `${eyesResult.duration}ms`,
       speedup
