@@ -13,10 +13,11 @@ if (!fs.existsSync(resultsDir)) {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Wizang EYES Extraction Script (Direct from terazap_eyes/extractor.py)
+// Wizang EYES Extraction Function (Direct from terazap_eyes/extractor.py)
+// Self-executing function so it returns the extracted array directly.
 // ─────────────────────────────────────────────────────────────────────────────
 const EYES_EXTRACT_JS = `
-() => {
+(() => {
     const interactive = [];
     const seen = new Set();
     const vh = window.innerHeight;
@@ -96,12 +97,12 @@ const EYES_EXTRACT_JS = `
     });
 
     return interactive;
-}
+})()
 `;
 
-// Simple and accurate token estimator (fallback if gpt-tokenizer is not installed)
+// Safe token estimator (Standard BPE ~ 3.8 chars/token)
 function estimateTokens(text) {
-  // Approximate standard BPE: 1 token ~ 4 chars / 0.75 words
+  if (!text || typeof text !== "string") return 0;
   return Math.ceil(text.length / 3.8);
 }
 
@@ -138,27 +139,39 @@ async function runBenchmark() {
 
     try {
       // 1. Load Page with consistent state
-      await page.goto(site.url, { waitUntil: "domcontentloaded", timeout: 20000 });
+      await page.goto(site.url, { waitUntil: "domcontentloaded", timeout: 25000 });
       await page.waitForTimeout(1500); // Allow dynamic hydration to settle
 
       // ───────────────────────────────────────────────────────────────────────
       // METHOD A: Microsoft Playwright MCP (ariaSnapshot)
       // ───────────────────────────────────────────────────────────────────────
       const pwStart = performance.now();
-      const ariaSnapshot = await page.locator(":root").ariaSnapshot();
+      let ariaSnapshot = "";
+      
+      try {
+        if (typeof page.locator === "function") {
+          ariaSnapshot = (await page.locator("body").ariaSnapshot()) || "";
+        }
+      } catch (pwErr) {
+        try {
+          ariaSnapshot = (await page.locator(":root").ariaSnapshot()) || "";
+        } catch (e2) {
+          ariaSnapshot = `[ARIA Snapshot Error: ${e2.message}]`;
+        }
+      }
+      
       const pwEnd = performance.now();
       const pwLatency = Math.round(pwEnd - pwStart);
       const pwTokens = estimateTokens(ariaSnapshot);
-      const pwLength = ariaSnapshot.length;
 
       // Save raw Playwright snapshot
-      fs.writeFileSync(path.join(resultsDir, `${siteSlug}_playwright_mcp.yaml`), ariaSnapshot, "utf8");
+      fs.writeFileSync(path.join(resultsDir, `${siteSlug}_playwright_mcp.yaml`), ariaSnapshot || "", "utf8");
 
       // ───────────────────────────────────────────────────────────────────────
       // METHOD B: Wizang EYES (Semantic 2D Coordinate Extractor)
       // ───────────────────────────────────────────────────────────────────────
       const eyesStart = performance.now();
-      const rawElements = await page.evaluate(EYES_EXTRACT_JS);
+      const rawElements = (await page.evaluate(EYES_EXTRACT_JS)) || [];
       const eyesEnd = performance.now();
       const eyesLatency = Math.round(eyesEnd - eyesStart);
 
@@ -174,7 +187,6 @@ async function runBenchmark() {
       // METHOD C: Live Cloud API Test
       // ───────────────────────────────────────────────────────────────────────
       let cloudLatency = "N/A";
-      let cloudElements = 0;
       try {
         const cloudStart = performance.now();
         const response = await fetch(CLOUD_API_URL, {
@@ -184,17 +196,17 @@ async function runBenchmark() {
         });
         const cloudEnd = performance.now();
         if (response.ok) {
-          const data = await response.json();
           cloudLatency = `${Math.round(cloudEnd - cloudStart)}ms`;
-          cloudElements = data.element_count || 0;
+        } else {
+          cloudLatency = `HTTP ${response.status}`;
         }
       } catch (err) {
-        cloudLatency = "Failed (Network/Auth)";
+        cloudLatency = "Unreachable (Dev mode)";
       }
 
       // Calculate Savings
       const tokenDiff = pwTokens - eyesTokens;
-      const tokenPercent = Math.round((tokenDiff / pwTokens) * 100);
+      const tokenPercent = pwTokens > 0 ? Math.round((tokenDiff / pwTokens) * 100) : 0;
 
       summaryResults.push({
         site: site.name,
@@ -213,7 +225,7 @@ async function runBenchmark() {
       console.log(`  📊 Token Difference: ${tokenPercent}% reduction with EYES`);
 
     } catch (err) {
-      console.error(`  ✗ Error testing ${site.name}:`, err.message);
+      console.error(`  ✗ Error testing ${site.name}:`, err);
     }
   }
 
