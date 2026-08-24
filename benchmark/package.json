@@ -1,0 +1,12 @@
+{
+  "name": "eyes-vs-playwright-benchmark",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node benchmark.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1",
+    "gpt-tokenizer": "^2.8.1"
+  }
+}
